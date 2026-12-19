@@ -7928,5 +7928,42 @@
       "caption": "Die Teile eines Essays ordnen",
       "sha256": "0b2d2506675dfae73a557365cb3bb29d1c1c0f5fef24df86a3ecd923c9551d3d"
     }
+  ],
+  "vergleiche": [
+    [
+      "Bestimmtheit",
+      "Jeg ser en bil.",
+      "Bilen er blå.",
+      "Welche Zeile greift etwas Bekanntes auf?",
+      "Bilen meint das bereits eingeführte Auto. Die Endung -en übernimmt hier die Rolle des bestimmten Artikels."
+    ],
+    [
+      "Satzanfang",
+      "Jeg leser i dag.",
+      "I dag leser jeg.",
+      "Welche Wörter wechseln die Plätze, wenn die Zeitangabe vorn steht?",
+      "Leser steht weiterhin an zweiter Satzgliedposition. Jeg folgt in der zweiten Fassung dem Verb."
+    ],
+    [
+      "Verneinung",
+      "Hun kommer ikke.",
+      "Jeg vet at hun ikke kommer.",
+      "Wo steht die Verneinung im Nebensatz?",
+      "Im Nebensatz nach at steht ikke vor dem gebeugten Verb. Vergleiche die umgekehrte Reihenfolge im ersten Satz."
+    ],
+    [
+      "Eigentum",
+      "Ida henter jakken sin.",
+      "Ida henter jakken hennes.",
+      "Wann holt Ida ihre eigene Jacke?",
+      "Sin verweist auf das Subjekt Ida. Hennes gehört hier zu einer anderen weiblichen Person."
+    ],
+    [
+      "Bedingung",
+      "Hvis jeg får tid, kommer jeg.",
+      "Hadde jeg hatt tid, ville jeg ha kommet.",
+      "Welche Möglichkeit ist bereits verstrichen?",
+      "Die zweite. Hadde hatt und ville ha kommet stellen eine nicht verwirklichte Alternative für die Vergangenheit vor."
+    ]
   ]
 }
