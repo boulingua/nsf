@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Eine helfende Hand“ auf dem Lernblatt an. Falls du o
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Hver lørdag driver tre naboer reparasjonsbordet vårt. I fjor måned la vi merke til at den samme personen alltid ble sent for å rydde. En frivillig foreslo å trekke navn fra en hatt. En annen pekte på at to personer trenger den siste bussen. Vi kom overeens om å dele dagen inn i oppgaver for åpning og stenging. De som går tidlig, setter nå opp bordene før den første besøket ankommer.
+Hver lørdag driver tre naboer reparasjonsbordet vårt. I fjor måned la vi merke til at den samme personen alltid ble sent for å rydde. En frivillig foreslo å trekke navn fra en hatt. En annen pekte på at to personer trenger den siste bussen. Vi kom overeens om å dele dagen inn i oppgaver for åpning og stenging. De som går tidlig, setter nå opp bordene før det første besøket ankommer.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -75,7 +75,7 @@ Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirku
 **Aus dem Text**
 
 {{< tl block >}}
-Hver · for · overeens · ankommer
+Hver · for · om · ankommer
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Hver lørdag driver tre naboer reparasjonsbordet vårt. I fjor måned la vi merke til at den samme personen alltid ble sent for å rydde. En frivillig foreslo å trekke navn fra en hatt. En annen pekte på at to personer trenger den siste bussen. Vi kom 〔 … 〕 om å dele dagen inn i oppgaver for åpning og stenging. De som går tidlig, setter nå opp bordene før den første besøket ankommer.
+Hver lørdag driver tre naboer reparasjonsbordet vårt. I fjor måned la vi merke til at den samme personen alltid ble sent for å rydde. En frivillig foreslo å trekke navn fra en hatt. En annen pekte på at to personer trenger den siste bussen. Vi kom overeens om å dele dagen inn i oppgaver for åpning og stenging. De som går tidlig, setter nå opp bordene før det første besøket 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-overeens
+ankommer
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

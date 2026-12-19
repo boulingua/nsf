@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Umweltfreundlich unterwegs“ auf dem Lernblatt an. Fa
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Turen til idrettshallen tar tolv minutter med sykkelen. Bussen tar en omvei, men har plass til en hel lag. Om kvelden kjører den bare én gang i timen. Treningen slutter klokken åtte.
+Turen til idrettshallen tar tolv minutter med sykkelen. Bussen tar en omvei, men har plass til et helt lag. Om kvelden kjører den bare én gang i timen. Treningen slutter klokken åtte.
 {{< /tl >}}
 
 Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls eine Reihenfolge unklar bleibt, verbinde die Ereignisse mit einer gestrichelten Linie.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Turen til idrettshallen tar tolv minutter med sykkelen. Bussen tar en omvei, men har plass til en hel lag. Om kvelden 〔 … 〕 den bare én gang i timen. Treningen slutter klokken åtte.
+Turen til idrettshallen tar tolv minutter med sykkelen. Bussen tar en omvei, men har plass til et helt lag. Om kvelden 〔 … 〕 den bare én gang i timen. Treningen slutter klokken åtte.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

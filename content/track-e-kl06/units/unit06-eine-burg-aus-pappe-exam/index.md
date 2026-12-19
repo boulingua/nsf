@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Til byfestivalen bygger klassen vår en borg av gamle esker. Vi skjærer ut vinduene og maler en bro på gulvet. Den høyste tårnet er en meter høyt. En vindstøt rører taket.
+Til byfestivalen bygger klassen vår en borg av gamle esker. Vi skjærer ut vinduene og maler en bro på gulvet. Det høyeste tårnet er en meter høyt. Et vindkast får taket til å bevege seg.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -79,7 +79,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-En vindstøt rører taket.
+Et vindkast får taket til å bevege seg.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

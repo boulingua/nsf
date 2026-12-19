@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Et atlas registrerer en sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt. Skissen har ingen målestokk. Et brev nevner en sesongbasert bruk.
+Et atlas registrerer et sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt. Skissen har ingen målestokk. Et brev nevner en sesongbasert bruk.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

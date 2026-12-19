@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Etter turen leter vi etter en teltsted. Gresset på skråningen er fortsatt vått. Vi reiser teltet ved skogkanten. Om natten hører vi en ugle.
+Etter turen leter vi etter en teltplass. Gresset på skråningen er fortsatt vått. Vi reiser teltet ved skogkanten. Om natten hører vi en ugle.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-En fortellingsring nedtegner historien om en forlatt verksted. Ved hver gjentakelse kommer et gjenstand til. I siste runde står et fullt orkester der. Kronikøren ønsker kun å arkivere den første versjonen. De involverte ser derimot endringene som selve gjenstanden i prosjektet. Arkivet kan ta opp en opptak og en kort ledsagende brosjyre. Det første opptaket varer åtte minutter. Et medlem har en liste over alle tilleggene.
+En fortellingsring nedtegner historien om et forlatt verksted. Ved hver gjentakelse kommer et gjenstand til. I siste runde står et fullt orkester der. Kronikøren ønsker kun å arkivere den første versjonen. De involverte ser derimot endringene som selve gjenstanden i prosjektet. Arkivet kan ta opp en opptak og en kort ledsagende brosjyre. Det første opptaket varer åtte minutter. Et medlem har en liste over alle tilleggene.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

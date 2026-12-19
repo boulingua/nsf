@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-I ruteplanen står det to forbindelser til verkstedet. Den tidlige turen slutter klokken syv på stasjonen. Fra der tar det en kvart time å gå til fots. Skiften starter klokken sju og en halv. Den senere forbindelsen faller bort på mandager.
+I ruteplanen står det to forbindelser til verkstedet. Den tidlige turen slutter klokken syv på stasjonen. Derfra tar det et kvarter å gå. Skiftet begynner klokka halv åtte. Den senere forbindelsen faller bort på mandager.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

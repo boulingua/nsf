@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Genau lesen und untersuchen“ auf dem Lernblatt an. F
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-I den første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett. Barnet står under et tak.
+I det første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett. Barnet står under et tak.
 {{< /tl >}}
 
 Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls eine Reihenfolge unklar bleibt, verbinde die Ereignisse mit einer gestrichelten Linie.
@@ -77,7 +77,7 @@ Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls
 **Aus dem Text**
 
 {{< tl block >}}
-den · det · etter · tak
+det · siste · etter · tak
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-I den første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter 〔 … 〕 en forklaring. En liten detalj blir ofte oversett. Barnet står under et tak.
+I det første avsnittet av en fortelling venter et barn ved kaien. I det 〔 … 〕 bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett. Barnet står under et tak.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -138,7 +138,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-etter
+siste
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

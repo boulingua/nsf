@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Eine Zeitzeugin zeigt ein Foto“ auf dem Lernblatt an
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-På baksiden av et fotografi har noen blyantskrevet «Siste vakt, sannsynligvis april». Bildet viser ni arbeidere i tunge frakker utenfor en fabrikk. En tidligere ansatt, intervjuet tiår senere, identifiserer den tredje figuren som sin far og husker at han tok et annet jobb før fabrikken stengte. Det lokale arkivet foreslår teksten «Den siste vakten forlater fabrikken». Dets kurator peker på at blyantskriftene kan referere til én arbeiders siste dag. Verken fotografen eller personen som la til notatet er identifisert.
+På baksiden av et fotografi har noen blyantskrevet «Siste vakt, sannsynligvis april». Bildet viser ni arbeidere i tunge frakker utenfor en fabrikk. En tidligere ansatt, intervjuet tiår senere, identifiserer den tredje figuren som sin far og husker at han tok en annen jobb før fabrikken stengte. Det lokale arkivet foreslår teksten «Den siste vakten forlater fabrikken». Dets kurator peker på at blyantskriftene kan referere til én arbeiders siste dag. Verken fotografen eller personen som la til notatet er identifisert.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-På baksiden av et fotografi har noen blyantskrevet «Siste vakt, sannsynligvis april». Bildet viser ni arbeidere i tunge frakker utenfor en fabrikk. En tidligere ansatt, intervjuet tiår senere, identifiserer den tredje figuren som sin far og husker at han tok et annet jobb før fabrikken stengte. Det lokale arkivet foreslår teksten «Den siste vakten forlater fabrikken». Dets kurator peker på at blyantskriftene kan referere til én arbeiders siste dag. Verken fotografen eller personen som la til notatet er 〔 … 〕.
+På baksiden av et fotografi har noen blyantskrevet «Siste vakt, sannsynligvis april». Bildet viser ni arbeidere i tunge frakker utenfor en fabrikk. En tidligere ansatt, intervjuet tiår senere, identifiserer den tredje figuren som sin far og husker at han tok en annen jobb før fabrikken stengte. Det lokale arkivet foreslår teksten «Den siste vakten forlater fabrikken». Dets kurator peker på at blyantskriftene kan referere til én arbeiders siste dag. Verken fotografen eller personen som la til notatet er 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

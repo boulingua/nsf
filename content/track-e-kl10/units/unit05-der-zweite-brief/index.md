@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Zwei Stimmen aus einem Buch“ auf dem Lernblatt an. F
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren sin hvordan han ventet ved den samme døra. Leserne får vite klokkeslettet, men aldri navnet på huset. Begge stemmene virker oppriktige. Brevene er datert samme dag.
+«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren hvordan han ventet ved den samme døra. Leserne får vite klokkeslettet, men aldri navnet på huset. Begge stemmene virker oppriktige. Brevene er datert samme dag.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren sin hvordan han ventet ved den samme døra. Leserne får vite 〔 … 〕, men aldri navnet på huset. Begge stemmene virker oppriktige. Brevene er datert samme dag.
+«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren hvordan han ventet ved den samme døra. Leserne får vite 〔 … 〕, men aldri navnet på huset. Begge stemmene virker oppriktige. Brevene er datert samme dag.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

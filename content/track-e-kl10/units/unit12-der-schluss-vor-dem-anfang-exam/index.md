@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Den første setningen i en roman lyder: «Da jeg kom tilbake, var stasjonen borte». I det siste kapittelet planlegger et barn å reise alene for første gang. Mellom disse to scenene ligger en endring av fortellingstid. Bare en rød koffert dukker opp i begge scenene. Kofferten tilhører moren. I den siste avsnittet åpnes stasjonen på nytt.
+Den første setningen i en roman lyder: «Da jeg kom tilbake, var stasjonen borte». I det siste kapittelet planlegger et barn å reise alene for første gang. Mellom disse to scenene ligger en endring av fortellingstid. Bare en rød koffert dukker opp i begge scenene. Kofferten tilhører moren. I det siste avsnittet åpnes stasjonen på nytt.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -79,7 +79,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-I den siste avsnittet åpnes stasjonen på nytt.
+I det siste avsnittet åpnes stasjonen på nytt.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

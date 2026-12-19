@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Die Welt neu betrachten“ auf dem Lernblatt an. Falls
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder regelmessig så snart visningen zoomes ut. Rækkefølgen avhenger også av den siste søket. Det vises maksimalt ti treff.
+Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder regelmessig så snart visningen zoomes ut. Rækkefølgen avhenger også av det siste søket. Det vises maksimalt ti treff.
 {{< /tl >}}
 
 Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls eine Reihenfolge unklar bleibt, verbinde die Ereignisse mit einer gestrichelten Linie.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder 〔 … 〕 så snart visningen zoomes ut. Rækkefølgen avhenger også av den siste søket. Det vises maksimalt ti treff.
+Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder 〔 … 〕 så snart visningen zoomes ut. Rækkefølgen avhenger også av det siste søket. Det vises maksimalt ti treff.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-For den nye verkstedet skriver vi en kort instruksjon. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv. Kassene står nede i skapet. Til slutt teller noen penselene.
+For det nye verkstedet skriver vi en kort instruksjon. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv. Kassene står nede i skapet. Til slutt teller noen penselene.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

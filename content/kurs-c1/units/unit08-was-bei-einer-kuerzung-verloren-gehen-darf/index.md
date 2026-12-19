@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Vom langen Text zur Kurzfassung“ auf dem Lernblatt a
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Komiteen ville støtte en seks måneders forlengelse av kveldstrafikken hvis operatøren beholdt stoppestedet ved elvebredden. To medlemmer ba også om en gjennomgang av billettprisene, selv om de ikke gjorde støtten sitt betinget av dette. Formannen samtykket i å skrive til operatøren og rapportere tilbake før neste møte. En intern oppsummering reduserte diskusjonen til «Komiteen støtter kveldstrafikk og prisgjennomgang». Oppsummeringen sirkuleres til sjåførene som forbereder neste måneds ruter. Et foreslått endring av ruten ville gå forbi elvebredden for å spare ni minutter.
+Komiteen ville støtte en seks måneders forlengelse av kveldstrafikken hvis operatøren beholdt stoppestedet ved elvebredden. To medlemmer ba også om en gjennomgang av billettprisene, selv om de ikke gjorde støtten sin betinget av dette. Formannen samtykket i å skrive til operatøren og rapportere tilbake før neste møte. En intern oppsummering reduserte diskusjonen til «Komiteen støtter kveldstrafikk og prisgjennomgang». Oppsummeringen sirkuleres til sjåførene som forbereder neste måneds ruter. En foreslått endring av ruten ville gå forbi elvebredden for å spare ni minutter.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -75,7 +75,7 @@ Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirku
 **Aus dem Text**
 
 {{< tl block >}}
-Komiteen · billettprisene · reduserte · minutter
+Komiteen · billettprisene · oppsummering · minutter
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Komiteen ville støtte en seks måneders forlengelse av kveldstrafikken hvis operatøren beholdt stoppestedet ved elvebredden. To medlemmer ba også om en gjennomgang av 〔 … 〕, selv om de ikke gjorde støtten sitt betinget av dette. Formannen samtykket i å skrive til operatøren og rapportere tilbake før neste møte. En intern oppsummering reduserte diskusjonen til «Komiteen støtter kveldstrafikk og prisgjennomgang». Oppsummeringen sirkuleres til sjåførene som forbereder neste måneds ruter. Et foreslått endring av ruten ville gå forbi elvebredden for å spare ni minutter.
+Komiteen ville støtte en seks måneders forlengelse av kveldstrafikken hvis operatøren beholdt stoppestedet ved elvebredden. To medlemmer ba også om en gjennomgang av 〔 … 〕, selv om de ikke gjorde støtten sin betinget av dette. Formannen samtykket i å skrive til operatøren og rapportere tilbake før neste møte. En intern oppsummering reduserte diskusjonen til «Komiteen støtter kveldstrafikk og prisgjennomgang». Oppsummeringen sirkuleres til sjåførene som forbereder neste måneds ruter. En foreslått endring av ruten ville gå forbi elvebredden for å spare ni minutter.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

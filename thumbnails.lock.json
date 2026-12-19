@@ -624,14 +624,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit01_geraeusche-sammeln_exam-teacher.pdf": {
-    "pdf_sha256": "1aad78c4acd64ca6d240bd48eee2cc75228c13a1a8ebe2cf8b3259ad90771376",
-    "png_sha256": "78bd2196475a0138cc90ea0c34eda0d01e7a841e3c4ef9cf9a4490c4261986b8",
+    "pdf_sha256": "b7add7b1fe832e2eaef39ba3728880e71d80fe9ba10ce8f3c1f57f37c022c0cf",
+    "png_sha256": "30dcdb2a495bd474a066517ee1417984b05bafd546b0eb4d67964f88c6d7c5dd",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit01_geraeusche-sammeln_exam.pdf": {
-    "pdf_sha256": "289d3240b23673aef5de28c9ef1a8fc54cd50507984ee930273665288e4906f8",
-    "png_sha256": "a07079f540ef56e38963049b3bd730811c505fa6553d93589cce07e9d13dde41",
+    "pdf_sha256": "731a35fd8b599999adcf12e540363c6c5bb8d6317a3254cf86e169c5bf1b8e0e",
+    "png_sha256": "4ba91a9df6e1cb6f3e3eb64f029609ebdb4e9d27b8bb0cc832708b7c1074cf16",
     "standard": "1000px",
     "width": 1000
   },
@@ -744,14 +744,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit03_zeltplatz-am-hang_exam-teacher.pdf": {
-    "pdf_sha256": "414f0eb37bd2590e2d05d5aa4ad389cae1d88b5d62dc2f767da8c28629d5f146",
-    "png_sha256": "62dbd80ae90bf577c51c865e5ed67ef723bdf669ab465a447db81ec307484ba2",
+    "pdf_sha256": "ab92a62b661f585439e16a9ed34cf7ff18a77a06bde161b7e27ac8cb857cf72f",
+    "png_sha256": "5b5ede3f84485acccae53d45262d2016f194eced93954225a3dd47752b188546",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit03_zeltplatz-am-hang_exam.pdf": {
-    "pdf_sha256": "b90e09ac6ee251667054885e5cdf0d751f5207376b1054996c5c2fc5793e27ee",
-    "png_sha256": "e14d3e0a5e6a7c328736ea8b87cc2398f3e91e7d442c3ece5c0fd029b750dde1",
+    "pdf_sha256": "a883293bda4a279555598abb9a3233d1182424e34f9fe91c20ef0fff2e42932e",
+    "png_sha256": "1eedddf4b33354a0de148e2a04472f57e4b3bbed1fdf833d9f395d6235848bc7",
     "standard": "1000px",
     "width": 1000
   },
@@ -816,14 +816,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit05_das-falsche-ticket_exam-teacher.pdf": {
-    "pdf_sha256": "4221dd4b17630a94bb3abb7aaadc1e78acd155200b61c9880fba6a6e50f3c8ee",
-    "png_sha256": "ae3e642c407db8a84e8d6139d79950897e228d2448af7529f6de1d7a7761a726",
+    "pdf_sha256": "c8fdee68f96f04dbc2bfba360fbca963bba59b65f7fcd1a93880cf683cef04e7",
+    "png_sha256": "84459e2a65fe5b163857781fdab662d90163d2914cb966d98b310d005633df3a",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit05_das-falsche-ticket_exam.pdf": {
-    "pdf_sha256": "a2c2d2073e85bd4952f95351838e5345a936b8dcfcefe39b780e41fe14916ead",
-    "png_sha256": "e4576fbc7d1555993286a4a144ad118cbec1f78ec7e43784bf3358ebaa6488b2",
+    "pdf_sha256": "f0f9475ab1f3f277ed498bcd384287a871a6cf48439de00228302354bee15311",
+    "png_sha256": "f123f180258a386b1ddccdd81da1bf6817a87c13502cf6baad97b40bda0afc11",
     "standard": "1000px",
     "width": 1000
   },
@@ -900,14 +900,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit06_eine-burg-aus-pappe_exam-teacher.pdf": {
-    "pdf_sha256": "4788acd01b3c82f8975adb94b8eea882ae7ca3ab0befac71364dd6cf28bf719f",
-    "png_sha256": "7632eefed820e7a42d8102feb4d3a0d9d1910ae388eea6c00363631145445a19",
+    "pdf_sha256": "8d5b21caa6685b797033194526e217398d658948fde3ed8ec3ef04cfb52d7a86",
+    "png_sha256": "ab96f684c807fe5167e4aae8cda7395a9a916048fb7f2316c9e15e2526eedea7",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit06_eine-burg-aus-pappe_exam.pdf": {
-    "pdf_sha256": "cdd7eb0d72ec0f14fe1179d30770c3e841c4b5d3108aaaaf30a86fe84bbb1cb4",
-    "png_sha256": "e4ba595529dc4995588c08e336fef05e90c2889daebc02c626ecce4720763f45",
+    "pdf_sha256": "dd0b02c9205b3e6b1861e380e9c3ffeac8cacee3105dccc59ba4c5e61ef89a7d",
+    "png_sha256": "1b8c4caf9b3f315562f0d85b8b8030e9d2770ab902b9d5e5056d43187b22b03c",
     "standard": "1000px",
     "width": 1000
   },
@@ -1020,14 +1020,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit08_die-werkstatt-oeffnet_exam-teacher.pdf": {
-    "pdf_sha256": "246e90fd8096a436d08752cfb88cf3645883953ee868cb937fbc73945c6e7313",
-    "png_sha256": "6a665b20d57c2f055d7d890beb4702c3ab3a3a1ee897312210707d48c5461673",
+    "pdf_sha256": "09f7fb3f4b9e69b3b090defc3c20e73268910c0ce85a90b5d795fb98a843af91",
+    "png_sha256": "1e3ee139914351aa08020508475460b2154abd5fb8f94214c0caf43cd294ac44",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit08_die-werkstatt-oeffnet_exam.pdf": {
-    "pdf_sha256": "2305c5b84d5a275a9327aab8ea43cffe107b3298fb1a8a3155c8641125d2e361",
-    "png_sha256": "e55addd4bf274d4b5459094c1caf336acedfb57dbd596c85e05784b84869a79a",
+    "pdf_sha256": "bd8c8951a37423476dee33c96e933d1cf374b5e253536c1add336b4a20c8ebc0",
+    "png_sha256": "06d4b32eb7cc486339c76d40fc14c87ad91f270cc87567557b9a062fd2e910bd",
     "standard": "1000px",
     "width": 1000
   },
@@ -1092,14 +1092,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit09_eine-andere-art-zu-fragen_exam-teacher.pdf": {
-    "pdf_sha256": "b6de53a8bb2d39e1bfff223e820e84d2a1c1a8050779ae239ee20c7a8689f914",
-    "png_sha256": "6932ddee3cb54907e21c6008536fb01855f0717a884989373f744a2ce82af16b",
+    "pdf_sha256": "fd9849ae68a1e75fb68d894c8110b3c7c47f8aeae5dafe43cdfa0968733a6778",
+    "png_sha256": "6115f8299ae42283c5eb8ded90dd572a1e78a39224f73ebec0d02a3c0cfc2579",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit09_eine-andere-art-zu-fragen_exam.pdf": {
-    "pdf_sha256": "c9620d63807e558503183ce1dd55512372e2dcc1edcef24fa5319c1623b4239a",
-    "png_sha256": "2eab2b7ad982a67c8f9b578c1c0d341a3784dd31ea211692ddc5f2365ceb0285",
+    "pdf_sha256": "4e14677b1b9b4d642c2372f92381ae0780fd2cc3d7036f8230725b435b856ed8",
+    "png_sha256": "cd52faccb23175384b206e092e737dec18b7418fef8e853bc2572ebcd52cbbfa",
     "standard": "1000px",
     "width": 1000
   },
@@ -1272,14 +1272,14 @@
     "width": 1000
   },
   "static/downloads/a2/unit12_unsere-projektmappe_exam-teacher.pdf": {
-    "pdf_sha256": "5b62a597d9569d2d2148ccb981c9bdb93d82e3b17a27100e8810915af1caa4fd",
-    "png_sha256": "57af12a90bbb00ddc7b3f90a97823e5a0daa2c0c4e42753fb768b09f306b1f1c",
+    "pdf_sha256": "2848217da8b5bbebb8803ae5c1418b7e4b2273d49abafbe5c89b4fb1a8650f64",
+    "png_sha256": "375dbe02ab3934a006577973a69bd3489e50b26559f83c275c792b2e065339c2",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a2/unit12_unsere-projektmappe_exam.pdf": {
-    "pdf_sha256": "6389200ed175120ebf2885797a4c2728eb2284e6d59460e157f71cfc7d58e123",
-    "png_sha256": "62e368d9126e8a4891a5124b9b9611dbe7c90b6a9cbb3595d636cafd3d622855",
+    "pdf_sha256": "902612cec73b90e216fea5d87a549eeef9ada5d2ec47015320b956efddba6fe4",
+    "png_sha256": "c299701daed3dc871d703068cc0b1380b5c110fd92c5bedf0c343c020d661bd1",
     "standard": "1000px",
     "width": 1000
   },
@@ -1320,14 +1320,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit01_eine-zeitung-fuer-alle_exam-teacher.pdf": {
-    "pdf_sha256": "2ac5683c593432c629e994359c8f643a91f4fcaf460dd60b44bc51e481cc9cc2",
-    "png_sha256": "b0e3330c6af093ed61cbe17f03a0662f34d27cd9962fefcee84290111cb9f11a",
+    "pdf_sha256": "acbbe0dd2e5aea3931f90687a6aa9c215c766dd9a9ddd16037fa9b99f1481455",
+    "png_sha256": "f5e40e94f024c5185d1b54a427c076cf72fbf6452d1dafb8cac95fc74830a4f2",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit01_eine-zeitung-fuer-alle_exam.pdf": {
-    "pdf_sha256": "9e6f03cab8de48c7275c559ced7e38b67551f0238cb4f95cd9151b630d29a5c8",
-    "png_sha256": "19fdf72513187baf1aad576c89d6645c748a611df4d22303ea93570e6796de5b",
+    "pdf_sha256": "98214d0d5aa0ee50f2d80ccfb0ebd2ac6472e50dfd8a6b66c0db3695a3f6b6c1",
+    "png_sha256": "5eabe3b010a16911aff08fbddfa25f19f052cae5eb802f7e80b0ca8f01ac84be",
     "standard": "1000px",
     "width": 1000
   },
@@ -1416,14 +1416,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit03_der-weg-zur-halle_exam-teacher.pdf": {
-    "pdf_sha256": "8ee6f9d2f80701d2b675cbc71324ad657055e98b0861bf26c1c6d6501377519a",
-    "png_sha256": "1f54ad2d0b66a3261a6ebfc36ef87af1d3ac5293668481f11de28e7fe735780f",
+    "pdf_sha256": "49fdc5134e02dbe66eedadd9ffb03486e56050b7231d03407d9c379f3249fe8d",
+    "png_sha256": "da41b3fa48bb6296a1f27d590d2b92a3e7cc774260199fa8a2c45bba23fe295c",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit03_der-weg-zur-halle_exam.pdf": {
-    "pdf_sha256": "8629503941134681440828f83f05f2ff35688e96549772e9c304f6f8b9ad3b9b",
-    "png_sha256": "008430541f704c6c65895cdb75e8863fbbd3789786adbd21dc2538c094e90566",
+    "pdf_sha256": "70f829a0204d3604cddb8fecdeed43f8b8225b183280d20dd56e0c9c767dd2f9",
+    "png_sha256": "ff6748435ab209ceb52feee2a2d13b5f13d403f721f7bb76895341050e5d64fe",
     "standard": "1000px",
     "width": 1000
   },
@@ -1572,14 +1572,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit05_puenktlich-mit-gepaeck_exam-teacher.pdf": {
-    "pdf_sha256": "418236d1b44fd8d4980cb1e5ed037965a407fdcf065971f8cafce1e75b4893b4",
-    "png_sha256": "79b3500f65e5e81dc849bcdb462e547a2d9579f0a3f67c88e343066403339056",
+    "pdf_sha256": "26e2cc1981cd9c2c5e12d874dedf2c19068962a0bf876118919796f86b39e1c3",
+    "png_sha256": "1782a41fd78c82a116f7ff7e4141495bf8945709faae74fe50e4e896cce6f0ca",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit05_puenktlich-mit-gepaeck_exam.pdf": {
-    "pdf_sha256": "9771ddc0d25a93878ded57f0b12873ae867f3202155e70817cc2fca5ccf4e8da",
-    "png_sha256": "de96306298caf3effcaf1afcb056060251e8b9dd888fb89a3fa9ab0de3aa987c",
+    "pdf_sha256": "26a28bf06f87a4cfe22fb3c00eb67f5510d9939dc710bfc2d2874777e187029a",
+    "png_sha256": "47c9beb6c56925a49f7ec307ad46aca2b573a7ef480b8e383e5c88adcf7f8010",
     "standard": "1000px",
     "width": 1000
   },
@@ -1788,14 +1788,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit09_die-spur-im-text_exam-teacher.pdf": {
-    "pdf_sha256": "425b24e0d151c9f9693b5b8ffee5a42144e4818e0f5ab8fbea863a73e53b9331",
-    "png_sha256": "9151771867020bd48bd4f7e8d8c8655365d1fe82105a3032b687ad124719bdfc",
+    "pdf_sha256": "bad637ac8fd26e8a418283c396900a52153e64455cad90bbf3ba5b4b3ca06ff3",
+    "png_sha256": "197676f1eeabb31957af3e912f920b24897ecf33180392594b042ead8611cc17",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit09_die-spur-im-text_exam.pdf": {
-    "pdf_sha256": "de0ca2facbe1526364f95dfba623a578ffae543d331aa970d5996ca6531de9ee",
-    "png_sha256": "2daa720a37e3be6f30a252459fe50919e15abaebabe59fde0809ffce1e204cd3",
+    "pdf_sha256": "9a6161e2a04442ac7691dd3fab273e5fb2b423b029a752e8f30af1243143e636",
+    "png_sha256": "7f811f8b459ea2f0e6bca3e6415d581c29acc1e0ef08531e0d1fbad2e65abb0c",
     "standard": "1000px",
     "width": 1000
   },
@@ -1836,14 +1836,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit10_ein-leser-meldet-sich_exam-teacher.pdf": {
-    "pdf_sha256": "7dc57fe0bd78968cc78c9f7cb3045d11900c75cfc830cf84994b093fdb877fdb",
-    "png_sha256": "388ec9704525de245b6dc639305a8f1ac449b5b2c08aef71ccacde5babd8f6f3",
+    "pdf_sha256": "062d9f601ac5ca0b34b73ee7b41ce33d4b53b33011f417ea988915e9ccc1ed12",
+    "png_sha256": "22c4e12c2517c57fa7eb0cb5483aca7e4b255e77c8e4def185ade0eb7b086f14",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit10_ein-leser-meldet-sich_exam.pdf": {
-    "pdf_sha256": "7f607b8d6f1ef6b353fb76a689d0a26c9212f763f46eb1cfe5bdc5e1246585be",
-    "png_sha256": "1c1395a119c342debe967924b636cfe18d0bc87ad1d8fde9c2b5723ee707239d",
+    "pdf_sha256": "0907332d177ac3c17e6051c14d6eb23caff28efe8d258061e7c93b5c369379a1",
+    "png_sha256": "9090bb277df2dfa609e0a63452fd43ad20aed7f54d28122f387a65ce79c7d239",
     "standard": "1000px",
     "width": 1000
   },
@@ -1884,14 +1884,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit10_was-im-bericht-fehlt_exam-teacher.pdf": {
-    "pdf_sha256": "31f9c79ecb6b943ac08da3d6a79bf205d081228ba492d0e16877100f833b7183",
-    "png_sha256": "4b8be9c2698e7a2c67d0cd9d70f50c0c54d219c3e45d59cb889f38694da2d36b",
+    "pdf_sha256": "be13ff6b3d776df111b76123b4cd56229bedc6a2fa47402d67f56283f9106984",
+    "png_sha256": "c7dac0f861a761735e64a15461e6f99ed2126b3bb56543cf086edf78ef2f12da",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit10_was-im-bericht-fehlt_exam.pdf": {
-    "pdf_sha256": "a73182e7b8c478f9e6de982081affe824cc86d1c3807529a53d54521010532bd",
-    "png_sha256": "49c723b6f473d7befaedd17552a9a9cda738039f697d9fbcc1ccd64daa96187f",
+    "pdf_sha256": "dde225cc302e7b7588175379cb6f174f8562070d38898d83a8b03dabef047cb7",
+    "png_sha256": "9be1e720b1fd8fccf751ecc7ed9338aff7acbffeea15564edb0c6faaa1db1b2a",
     "standard": "1000px",
     "width": 1000
   },
@@ -1920,14 +1920,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit11_drei-minuten-auf-der-versammlung_exam-teacher.pdf": {
-    "pdf_sha256": "451294877042446a30fb9b8feec88a7c8a65dd18eaebd0dcb9d3d3a27bee20fb",
-    "png_sha256": "38d4673210b1d39b2c327b768a417a317d66deb42b680ce287308e9ab17c4906",
+    "pdf_sha256": "4f13c4ee4138e32b24f3faea86d23329baf992d433cb71bf9a28e3dd4973a903",
+    "png_sha256": "ae6744738b80271848f46e633be2a3edd90e3962bc06c1cb04a44c8cb0c5d815",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit11_drei-minuten-auf-der-versammlung_exam.pdf": {
-    "pdf_sha256": "b0ec5e4cb633b508960faf8fe68405398f50a98abf0d9cf9a5e9f13f55708568",
-    "png_sha256": "6f93c017cd4162fc72332f84e7d06e12d96b09a27a56295888d5207a04e71110",
+    "pdf_sha256": "02332b97b5959719ddc617ee241072e29e10388951b76a4a79361020db1f5ab3",
+    "png_sha256": "5c58194652daf5871a584b71202f9f7bfd8f9f7fe41cdf00ffe3359c3cd220b2",
     "standard": "1000px",
     "width": 1000
   },
@@ -2076,14 +2076,14 @@
     "width": 1000
   },
   "static/downloads/b2/unit02_zwei-minuten-im-rat_exam-teacher.pdf": {
-    "pdf_sha256": "67a610305e796fe7514cc77205ab9665ecdeaec6858614a5b5767bbf7b9220da",
-    "png_sha256": "5bcfe31b78dd26fe1f8597a9aaf2920f915e12208e5bd88a121e277356d3ade4",
+    "pdf_sha256": "1477989c8e12efcdb984fd5adbf79091bde0699eb73c9430e3fb75f2b5742747",
+    "png_sha256": "1d08d063d4222563da775f8a951185a4d29a33b6757d24caed5437dd5934a957",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b2/unit02_zwei-minuten-im-rat_exam.pdf": {
-    "pdf_sha256": "63a94650f373c9abf712f9debcae53cb9a9c89ac2c82729075e289bb2fce995d",
-    "png_sha256": "9d76cf3c961de3e164209ffca995df395c2a3a8eade76de94e09d4cd5514c06a",
+    "pdf_sha256": "59fa86b60fe260c3a0e619ced3ecf1e592cf9e1868bb7290aa75f605ecb4d691",
+    "png_sha256": "4acc7b7d4e4a8193efdd03b732b9e458eb246ddd70e1ac426331c170c6edcf88",
     "standard": "1000px",
     "width": 1000
   },
@@ -2172,14 +2172,14 @@
     "width": 1000
   },
   "static/downloads/b2/unit05_der-zweite-brief_exam-teacher.pdf": {
-    "pdf_sha256": "b152888f3e80344a956ab6356fe2455fca97090ed64e898338fe109c85211b56",
-    "png_sha256": "7cf5f8ff03f964e654a4fb464d25def59c343030deb830c4cbb6eb5824fa6fb7",
+    "pdf_sha256": "a61e286914f162ea93f8724c595b2900bc918563c8ea35dd5fe4b9a69d292cb3",
+    "png_sha256": "1f1c5ef609e2817ce355b8e817e56fd7e24ccad609aa49c0817b4ae30c93d2d8",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b2/unit05_der-zweite-brief_exam.pdf": {
-    "pdf_sha256": "cf0e3061e3a75b6723e3a05dd0a89040bc3807c8e4b2b3ae797169b827cc571a",
-    "png_sha256": "c78db76cde7c9918807c850f23c259b72425c2fa9cb0cf6b2375890d9daf7a54",
+    "pdf_sha256": "d9d0ce85100f4c5d9f4b4359a0e7ab260243f522682d56f72f117c0ae8d6d843",
+    "png_sha256": "b58e558e2a2073fef9f386b36f74f2e0a81c08bb3ffc760c068884a4e5b4e136",
     "standard": "1000px",
     "width": 1000
   },
@@ -2196,14 +2196,14 @@
     "width": 1000
   },
   "static/downloads/b2/unit06_die-ausgelassene-stunde_exam-teacher.pdf": {
-    "pdf_sha256": "088d1224b17edebdf76737b50eac665c0f39fd36efac8fe6034072a809c9db54",
-    "png_sha256": "afbc6af5e4cf893e216d6dab519c1dabd3abed6acf9107fef0b0e41dde0eb8a5",
+    "pdf_sha256": "221af7967991f8ef137f2dc31c2e66e38e6ffba8530ea00650747b38ddc7c640",
+    "png_sha256": "c8cacbb79c9df8e71137093708bfc5dbe909983053c86c3be1d5fda30fc78802",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b2/unit06_die-ausgelassene-stunde_exam.pdf": {
-    "pdf_sha256": "1b78c95f8fb8ef6f54995d32c7609182692988541119144dafc1ae3e4c165421",
-    "png_sha256": "8d5c8f611b233f3395332ee72d59d0bc042ebe6463f492fb266cdcf4a4a8fc2c",
+    "pdf_sha256": "3d881abf25f368757aea23b9fc7731458b40c1f97293bcb2a89473006efc8677",
+    "png_sha256": "5e1e27f875e2d1874d779e0fb73606fdf448d63b7ce141b38eab2acb74c05970",
     "standard": "1000px",
     "width": 1000
   },
@@ -2424,14 +2424,14 @@
     "width": 1000
   },
   "static/downloads/b2/unit12_der-schluss-vor-dem-anfang_exam-teacher.pdf": {
-    "pdf_sha256": "b683011c07b6a769b74834debfad4e0ab3da81ac2146ac1865b769a42b231e7d",
-    "png_sha256": "50771281ac0db577e8d76a331f699d057e72310bb8f6c9d06d983c32e41cb1e3",
+    "pdf_sha256": "293cfbad4e5d302519b904b304cebeca8981d960301bdfa2fdd192befff402e8",
+    "png_sha256": "c764ae6e8689b188cd7c27f17ff84dda6f4f6a012cf8deadd3048b461d4b3d5a",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b2/unit12_der-schluss-vor-dem-anfang_exam.pdf": {
-    "pdf_sha256": "0b5c543a99bb1c8f08c0a181b3504417af68207c0064706840632de8ae22c398",
-    "png_sha256": "1d067babee88f51bf862b95fe6bc62fc6e9f993bee67eba5ecdd41315b72ff5e",
+    "pdf_sha256": "7834be2932450dbb32409bbad3f5dc747e64c61881564f9c972c8e52b95cf255",
+    "png_sha256": "933d76c9b88d2321579ed06a285ca632234046194239bfd0b9f499440a429d04",
     "standard": "1000px",
     "width": 1000
   },
@@ -2496,14 +2496,14 @@
     "width": 1000
   },
   "static/downloads/c1/unit02_ein-name-auf-zwei-karten_exam-teacher.pdf": {
-    "pdf_sha256": "09ea7484e8dc42924c93fe267b53c53f19df3ebc61ab32970f4411358399f73f",
-    "png_sha256": "bcdef9fb79db2af51c095679f461102ea3db7311087cc9d0f91aae8fff002e7b",
+    "pdf_sha256": "02818e9029cb829830ce3c3b0188d85443c417be82a4ddbc93dd1ab02886ea9c",
+    "png_sha256": "c6aca68f7c3f0f0951ef6bc98a4272a63ce73012fec3f123c4467737322d8349",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/c1/unit02_ein-name-auf-zwei-karten_exam.pdf": {
-    "pdf_sha256": "10917bfbf4ec105373f3d902bcc29281716fc1c36d21aa004ecef319c5075447",
-    "png_sha256": "c6f9c0fc2801fd91b73c4dbad5a0d40328dfcca09f003e42f5061673a6bb0624",
+    "pdf_sha256": "9d770be14cf4764095c166a8608f21411e88ca8fcee485f96601812b16353225",
+    "png_sha256": "2b2d328fb2346d5cbfd468d74ce3413d43710c96a0e6176eeb47e7910dff7869",
     "standard": "1000px",
     "width": 1000
   },
@@ -2628,14 +2628,14 @@
     "width": 1000
   },
   "static/downloads/c1/unit06_die-karte-mit-der-mitte_exam-teacher.pdf": {
-    "pdf_sha256": "461afac54ed08e7f486b11fc3d503686c3debec049af13bf36640b28df1259c8",
-    "png_sha256": "dfa46e47029cd680a44ca0df5e0450c029ed20c6ca9f4757b7503db4a1def44e",
+    "pdf_sha256": "60dc2514d6c4a2a7cc99f4ecac7a98437d14233c7c0ee912f24331402de41ab0",
+    "png_sha256": "207c33571d1572805dfe55827a03ac2508b14a8a531c3f902731446625a7abcc",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/c1/unit06_die-karte-mit-der-mitte_exam.pdf": {
-    "pdf_sha256": "ebe9715f6429d2a33b2fc5f5fee58f047e712f21b11bd36907158d6f6996af7f",
-    "png_sha256": "a3f441f7645d30809ada89bc4beb5274920a0f0f1764588bcb072359a1d6524c",
+    "pdf_sha256": "92b87aed183f15b75d49a5b13b61085e3047282204d150bd9004c9c9c14e93a9",
+    "png_sha256": "833f06933d590f0bb36455a192c4246a0c6cc03804a06d4d8184ff6543ceac94",
     "standard": "1000px",
     "width": 1000
   },
@@ -2796,14 +2796,14 @@
     "width": 1000
   },
   "static/downloads/c1/unit10_wenn-die-vereinfachung-das-ergebnis-veraendert_exam-teacher.pdf": {
-    "pdf_sha256": "7427672bd4a7318142b15c7253b463151ec7e39fe12b53b1030d3e79a141d8a3",
-    "png_sha256": "4f3dd86acf4ae993d0f2ad6d8754573719f8be507d4683e3e906704964f899aa",
+    "pdf_sha256": "ecb32ae81880e0ffb6d1372f1a122dc0e8cdff0d79f4e8c6c85713f3c63aa7a1",
+    "png_sha256": "b282181e49a123f5ef694e82e28a4cc5c99e5c461792f3cfb8bc147323c2fe78",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/c1/unit10_wenn-die-vereinfachung-das-ergebnis-veraendert_exam.pdf": {
-    "pdf_sha256": "7283276b0802abc4c0e5efbd5b5746680d7a8d79384f09142de374964cab30d7",
-    "png_sha256": "b2efd25f4ed95b86e943053ebe45bdb3fba6962f5a1bc1f1778cafe04fe2a144",
+    "pdf_sha256": "6d277c12645d8584eb10968a785bc7cf0bbf5e7aaedb03f0b211b74de184afe8",
+    "png_sha256": "94dfcd5b074d653803ae3bb471e8a057dfa4b9d06f82528a518c4d42583fcb43",
     "standard": "1000px",
     "width": 1000
   },
@@ -2832,14 +2832,14 @@
     "width": 1000
   },
   "static/downloads/c1/unit11_eine-unerwartete-rueckfrage_exam-teacher.pdf": {
-    "pdf_sha256": "8da08e50797f3f410cfd0b9065cfb62f2552e9e78c9f581b1442f3126a496fd6",
-    "png_sha256": "4adba3cb0dcd5a61ab4f178ee4d9327756bd1dcc7c4d0c9bc733a04423928446",
+    "pdf_sha256": "a3bfbc96d0fe45195b21a53aeb8fac1bbe83fbf68188f3067c622dfa092dcc7c",
+    "png_sha256": "e587f07f4f0e9d1ff0afa20969fbbbbb74441beb7e886891f15bb04b043a34b6",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/c1/unit11_eine-unerwartete-rueckfrage_exam.pdf": {
-    "pdf_sha256": "3e6a624da30cba2ea59362a2407197fe955f38cdc3e49aff2a776bc632ab9637",
-    "png_sha256": "40d5ef5cbf731f52288a4eec6f71580b19d6579c15724105914b617ab141b1d2",
+    "pdf_sha256": "6647bad61ea9cf9473b889da8cbe0e253dc148c8fc78d945c50ffd3b918f1e73",
+    "png_sha256": "6f5d8a2f846a59f006635ce56d7e55a80fe46ec763c7e5b0fb683bffb0f09918",
     "standard": "1000px",
     "width": 1000
   },
@@ -2868,14 +2868,14 @@
     "width": 1000
   },
   "static/downloads/c1/unit12_was-wir-weitererzaehlen_exam-teacher.pdf": {
-    "pdf_sha256": "41f5fcca119b6d1c2fd98b8629ed2f28031d5d9e809a90a4cc57a0f1dc2a506b",
-    "png_sha256": "436b47174b640a7610f0e1b8f79197db8e3ea8abf040ed5f8346bbabf0e6338d",
+    "pdf_sha256": "f04a3afb134871249169574799384b266f1cefab679067c8cbe7514b45448677",
+    "png_sha256": "2aeb7ef9d6db74ef94b7cd4dfd4643431dad543948da419b6cb6474b5eb00727",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/c1/unit12_was-wir-weitererzaehlen_exam.pdf": {
-    "pdf_sha256": "33f4f3552cce92f0241ec83938fd21cafb3a7d22406dd67f943cd2840185d719",
-    "png_sha256": "7e08dce40902b4f56a8043c50ae1fa36b66bdbc1c9c8532e7a8d4b2867757405",
+    "pdf_sha256": "d85ec0001809ad2153897fb6e13315631b9b0f316ab1bdda183f38d4e5ea34a8",
+    "png_sha256": "55c1a8f855a09e6e6b93f346be4a9594f5c4c3631084b6f8a2cf41c8be18c43f",
     "standard": "1000px",
     "width": 1000
   },
@@ -2922,7 +2922,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit08-hinter-der-baeckerei-abbiegen.pdf": {
-    "pdf_sha256": "eb4d932d9e0e7d33d145e9ddcba2ac57fab98927d3c01a93b35308566ec86cb2",
+    "pdf_sha256": "aef4214e8df82e226710831898f818adf7da92f5ee0e3e1f3149b81dd7593a92",
     "png_sha256": "246fd5745e1c1a0684a15bf827dbb6e1ea40f2a451139ce0827b95c8d27c7c94",
     "standard": "1000px",
     "width": 1000
@@ -2952,7 +2952,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a2_unit01-ein-ticket-fuer-samstag.pdf": {
-    "pdf_sha256": "2d4cdc9ed081fcabd9bb1f8821365a87dcf11879cc18d93b7fb6d7cabcdafb3c",
+    "pdf_sha256": "f4e069f32b9eb6e5e7a979a9e9b617825afc9c472232719d13c1b939a67d5372",
     "png_sha256": "617d50af9f8eebddd2e8dc1a3c0fda633e0ad492d046ec444eca82d5e0d8af9b",
     "standard": "1000px",
     "width": 1000
@@ -3030,7 +3030,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-b1_unit02-ein-fairer-dienstplan.pdf": {
-    "pdf_sha256": "44fe8cc4ba17aaf7e01a954425e09f7ae53c0ffbaf911eefb7e117fb54423e5c",
+    "pdf_sha256": "058ff3bccf8bf953e617eee8bfb13d3e50e5d7c42521a32fa3a5b0b45dd0f051",
     "png_sha256": "40204d2d6dfc1228ff47f3226b603097a59edf393e8c20267d07cc09e518fc75",
     "standard": "1000px",
     "width": 1000
@@ -3174,7 +3174,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-c1_unit02-ein-foto-ohne-datum.pdf": {
-    "pdf_sha256": "43b688197c231d0b7401f5a3b1d6c2bb1ed467a0214206f86f086fa27a4d6e35",
+    "pdf_sha256": "c0415dcfd9bb9f2d46ee412b8deb43ce6ac6bd2c71a939d60e831270dfc30f7a",
     "png_sha256": "fc9bdbc3310b8665dc0b8009a5cd3bc58a519354e0487e02ea0b2f2c993f96aa",
     "standard": "1000px",
     "width": 1000
@@ -3210,7 +3210,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-c1_unit08-was-bei-einer-kuerzung-verloren-gehen-darf.pdf": {
-    "pdf_sha256": "d37f62f63c7cd022710b5757586cb9fb90370aec02c50d03f3db02d16d23629d",
+    "pdf_sha256": "06a452fdf1395da332f15645c1a82197cacfff17eb5e6412ae2997b531d207fa",
     "png_sha256": "b3a5829216895437217f36253b360639c6cc798763e45116924684e5e6e4c2bd",
     "standard": "1000px",
     "width": 1000
@@ -3336,13 +3336,13 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl06_unit05-das-falsche-ticket.pdf": {
-    "pdf_sha256": "5e3f5c57ab60bc6f998b31b57e317e0c0804e6ae28befe0f4b6b727e4139f53a",
+    "pdf_sha256": "78f0b1671381f9e737a10f48787e6770a91f9a4e61248d9494ea621884f671f1",
     "png_sha256": "0cc6779a8cd6b8ebaef5c58cb43b8815cdc0d8915789a6ef3e2cd779a32bd7fb",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e-kl06_unit06-eine-burg-aus-pappe.pdf": {
-    "pdf_sha256": "b6b942deb3cf1bcbab6510d08fc55794ca71251bae473d30bc84f84f93960921",
+    "pdf_sha256": "586e43a8281257b056fca5a4543ceb73555c2a6bbeeeb46d92f055e0133d58f1",
     "png_sha256": "c2ea0671a9fbafd677ea654978e25c0808e2486ec4390e3d8731f3953b74a2c2",
     "standard": "1000px",
     "width": 1000
@@ -3384,7 +3384,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl07_unit01-geraeusche-sammeln.pdf": {
-    "pdf_sha256": "27a86973f0f3b355c865ee123b3d89dcc1ba9c8c0045dfc896d1bf4c5bee47f4",
+    "pdf_sha256": "3577edc74bea6db866f8e1943132543159365a2b108d88a533b744eb15c3247d",
     "png_sha256": "06a013215dec05382b4df000157484e2c91fde09cd660f6bb24915221b3b06d6",
     "standard": "1000px",
     "width": 1000
@@ -3504,7 +3504,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl08_unit09-die-spur-im-text.pdf": {
-    "pdf_sha256": "844ba485e58cbf26b96e9b78ae741f11cad5a835d6f10e9c20d75ba31aaf7d71",
+    "pdf_sha256": "b79f786202e50b494c9336546099511d3595a17c0a83c8da24e9937ccc9b2c4d",
     "png_sha256": "af935a8268b5fa643994a78a0083d29127db0b61741453f101bf8ae71b93301e",
     "standard": "1000px",
     "width": 1000
@@ -3528,7 +3528,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl09_unit01-eine-zeitung-fuer-alle.pdf": {
-    "pdf_sha256": "6b751cd34959a7bbc326173ac2a539cede0eba9e6b886767dce8ae81ea2f9a58",
+    "pdf_sha256": "4f00384bd107864c8aeec7762a132e2ddca01df96a62b834b715e188659110bf",
     "png_sha256": "e43ad9d701c1d1d49e9f018641191cc05366f2483f050a424bcda6d12f0eb243",
     "standard": "1000px",
     "width": 1000
@@ -3582,7 +3582,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl09_unit10-ein-leser-meldet-sich.pdf": {
-    "pdf_sha256": "8b8bf3e1f91caf6fdf806150e3b79014765aebda9457024e1335eed99b06eb16",
+    "pdf_sha256": "68a97842cf07d0d513bd62cce29049543a73ac63fc1a677ab36de8691febe874",
     "png_sha256": "b35061b60adbdc5c2ae0ea0ff9d4bcb5fd3cb08609319c75017ee980d95bd424",
     "standard": "1000px",
     "width": 1000
@@ -3624,13 +3624,13 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl10_unit05-der-zweite-brief.pdf": {
-    "pdf_sha256": "d542cd0359b1179beadca2f35d996eee81184dc21916b1aec8fbbb0b33cfec9e",
+    "pdf_sha256": "320f48dd27ac11a3f85a2a38a7a1442d475896bfb4e70aee8c978d5056d8afc4",
     "png_sha256": "136c2ce443252da03618c1e49b631b7b5e88079b786f4bd259e1c835aeef8501",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e-kl10_unit06-die-ausgelassene-stunde.pdf": {
-    "pdf_sha256": "2c9080dc5a1313f96ecdb9e285e7b9416bb04d3f0ba7d15ba03e341edb77eeec",
+    "pdf_sha256": "eb5ce7f327aec7a30c613ef9270e2bb03bf3fdc6e3a52a42f3ef8d8126a62b4d",
     "png_sha256": "3f4ae337d46e719462ed6148aee860c1b578da867cffd28ab63e0f49807e7efc",
     "standard": "1000px",
     "width": 1000
@@ -3678,7 +3678,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl11_unit02-zwei-minuten-im-rat.pdf": {
-    "pdf_sha256": "1def0022bba26bff2d0b51b908f3ae6130650cefb35993e2ce5bf26cc50a3f30",
+    "pdf_sha256": "3531a49c4a19b21ec4b055ed5bda2cff63bcd925e748cb5025b6e3ffa1289893",
     "png_sha256": "85db06a1418fdf1c548c7a91f6ce8eb549eb8fd347c1d57abff3300bcb161f47",
     "standard": "1000px",
     "width": 1000
@@ -3750,7 +3750,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl12_unit02-ein-name-auf-zwei-karten.pdf": {
-    "pdf_sha256": "a96c924c0381212d555518d548eb72e57379f57a4d8b260afaeb11bbba41ef5d",
+    "pdf_sha256": "3a83684226fef2b86cc47b180163f8fde7758744cbd9d8f876531217a340030f",
     "png_sha256": "3f187dcf58aaf5eb70b1ec5f190624de42bd143870c6187bd7693caffd3e4629",
     "standard": "1000px",
     "width": 1000
@@ -3810,7 +3810,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl12_unit12-was-wir-weitererzaehlen.pdf": {
-    "pdf_sha256": "8cb8fcb1de4af647226d925733e00182c9f4b2a432bddae66ad7e4ca56013643",
+    "pdf_sha256": "6641010c7a3ca5b5f819703541f6af3ecd57e4d2e25577d3f623648b40d2ad29",
     "png_sha256": "5b6d87827a955422aef6423ede3c0a44fbe4e3b6fb9e4433698f3ef392831fdb",
     "standard": "1000px",
     "width": 1000
@@ -3846,7 +3846,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl13_unit06-die-karte-mit-der-mitte.pdf": {
-    "pdf_sha256": "2515861583e9e0b10ef3c2451b788a0b487159a0f2990d02c2bc141a556f4f3c",
+    "pdf_sha256": "fcaf879a8b3d908b23e6745d57ebc0a32ed6ac743228138a4de635970d237641",
     "png_sha256": "9c15e53876aca3dc7efb52a6acf1d039f638c0762769a78bbc6f954986155404",
     "standard": "1000px",
     "width": 1000
@@ -3876,7 +3876,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-e-kl13_unit11-eine-unerwartete-rueckfrage.pdf": {
-    "pdf_sha256": "de951b5a4b4edf9a6c9389c40445549432fcd5d8b6957ceb9763b37257f2468b",
+    "pdf_sha256": "830ae5484cd9f518aec668329e97e69ee340f448134a76c31f52c98ff0782c91",
     "png_sha256": "1a8886b5934b82e4eb98ad943e6a3940bf6ceca88bcc3920e2d16e1747d2912f",
     "standard": "1000px",
     "width": 1000
@@ -4044,7 +4044,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm-kl07_unit03-zeltplatz-am-hang.pdf": {
-    "pdf_sha256": "a913656079c5c6f0f1c6a7c25dc73368751e620cb778e48980e1cf1a860cad64",
+    "pdf_sha256": "db0b6255b4f0f59d5af451d4239ad5f655e6a056fa449f6519a005d44b518e87",
     "png_sha256": "616b2e60d683a779cbedda6809ac6856c490765f603e6907a616a3b386dbb9f4",
     "standard": "1000px",
     "width": 1000
@@ -4146,7 +4146,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm-kl08_unit08-die-werkstatt-oeffnet.pdf": {
-    "pdf_sha256": "e0ec17d56218617e1579f59b6d642948b1ba4efd51e6c6e1133c93694f251554",
+    "pdf_sha256": "775fabdded554c842a0416eaf420d0517eee838222d906a81846d6ae68ae5881",
     "png_sha256": "50b3fa3f429dc5d2f7b118c973f5b063464d8c6ca9543ee6e7e6f0749344a2b8",
     "standard": "1000px",
     "width": 1000
@@ -4200,7 +4200,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm-kl09_unit05-puenktlich-mit-gepaeck.pdf": {
-    "pdf_sha256": "e0cb8fda176e7049a189fc1d717d9572adda110caee1125b538a044e2626accd",
+    "pdf_sha256": "1044289450442ba60845c582935eb30fa0b4d96de130e74cbcaa1332f43a0715",
     "png_sha256": "fcf8e5928c3b4351529afb8276db653e5d3054f73f70696f44432ddfdb202c5e",
     "standard": "1000px",
     "width": 1000
@@ -4230,7 +4230,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm-kl09_unit10-was-im-bericht-fehlt.pdf": {
-    "pdf_sha256": "4e3189a10d6903c7dc9aca6e3f28a31866a602f9a92bec9c272629ea78d7e441",
+    "pdf_sha256": "57893710fc66d8610dbea2c17b52001bd372c81a3054cf5d4d6d818382809e36",
     "png_sha256": "b7ed688263c58dae70aeddec06e112ca8131750d231cbf5f0a47a30fcef10185",
     "standard": "1000px",
     "width": 1000
@@ -4260,7 +4260,7 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm-kl10_unit03-der-weg-zur-halle.pdf": {
-    "pdf_sha256": "107193640c24f6ddde0c9954063b2a646562618e6793d94f40c8d6140bb03aa0",
+    "pdf_sha256": "0c0faefd88229ec3fcbb03233ee18fa4e0abb6c679c541c28d265d65a6e45710",
     "png_sha256": "49df8ea8801d241720b51cabc0ceb88b70855ad9d474c0669562c64905546f9b",
     "standard": "1000px",
     "width": 1000
@@ -4404,14 +4404,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit08-hinter-der-baeckerei-abbiegen-teacher.pdf": {
-    "pdf_sha256": "591f67ee64b629a5fd952e93ec3b6671028655c56416d6915cb835bed24098e2",
-    "png_sha256": "1fdcc7a9d5ce47d2160f765b3006ffe12fabf66bdbff0dbc1a3a65535f2fb27e",
+    "pdf_sha256": "2eeba39816af2aa65cecaef5fc2b8703017c902e2a2b44a9ea9f03e421e209cb",
+    "png_sha256": "b53e2464bc491dfc1759801088cbd00317ce369ce8936e2df3fe1b3b0541824a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit08-hinter-der-baeckerei-abbiegen.pdf": {
-    "pdf_sha256": "b869709267552b197add9904163e1797ae3655d95b6990aa011124699b9692be",
-    "png_sha256": "22bc49a7f64157b00a4375bb065e164e3c6b2369c6cf79b98721a12911188c58",
+    "pdf_sha256": "3b3dc6a722a0a391839814f1254cc254530945e6d54ba855c73ff90028e85c6a",
+    "png_sha256": "cb042d0e9e9d8abea4a175e88151dfd579fe348f89cfe10f6da421230a73fe86",
     "standard": "1000px",
     "width": 1000
   },
@@ -4464,14 +4464,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a2_unit01-ein-ticket-fuer-samstag-teacher.pdf": {
-    "pdf_sha256": "95b3694d915d31385eab03b9b74c59a6ddbc4c3ae4e23cf43c14918da176c019",
-    "png_sha256": "fbd560257fa4fa51fc5256380f8a6b2f7855b1d5a4604e72ac5295836b15219b",
+    "pdf_sha256": "015d27774001f376c850cfa1a0bc3d93a1f1fd27e7e1f9b9b6b4d16d81e1af04",
+    "png_sha256": "eeadf4c0994d941ad3a2ea233663c18cb2435aa9666b8447570facee1a8bcdfb",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a2_unit01-ein-ticket-fuer-samstag.pdf": {
-    "pdf_sha256": "c25ac2daa258cd5e74d507f7c1d956fd055025f6f39bd9e7ea0a0e25c4736451",
-    "png_sha256": "b9ac08d9db12e3ec53b846e33c149a422a33bd73de14ef52d42618b9b650e693",
+    "pdf_sha256": "82002935f89679bba2ab9f27218cb9e30227d68741f2aebd3a82737e8a6684b2",
+    "png_sha256": "73a3cf0416f71dce0949e1441968d797245e9c341a27358fee195f3f5a42032c",
     "standard": "1000px",
     "width": 1000
   },
@@ -4620,14 +4620,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-b1_unit02-ein-fairer-dienstplan-teacher.pdf": {
-    "pdf_sha256": "05f304f6d9b5f56d7032fb3fb8665cf81c80818ca7f15eb2dff46616c89b4bd8",
-    "png_sha256": "131dd695db03fb7757fc77a15142406b62132f079a121a3005ddcf523747c703",
+    "pdf_sha256": "26d9bf77bf2b44648e58629a0a23140c138145d27748743038d0a1a130460ec2",
+    "png_sha256": "18db786e225888ce5235b0882e352ede797c0d0cfdcefeb6a035b51c7799818a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b1_unit02-ein-fairer-dienstplan.pdf": {
-    "pdf_sha256": "bba6e8782618181e9655649888bf6d1f7b455ddfe7d414ba7dac8eec3af7912b",
-    "png_sha256": "13f9d4162bbb71f49528d8c195c1361f936b5a6b91a7481b2fe6f67b8e1e0f11",
+    "pdf_sha256": "2916018dd91c8f44516b4bb5fe492821e09c97738f89d831f93d05ee26e98b9a",
+    "png_sha256": "7d2be98458568fa92bf8090c8eb98393f529fbb5e069673355088a1fd8847201",
     "standard": "1000px",
     "width": 1000
   },
@@ -4908,14 +4908,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-c1_unit02-ein-foto-ohne-datum-teacher.pdf": {
-    "pdf_sha256": "d66522d48b2b3ab70e6b8f9fd172a7ea18529a4e501e30c62da352d7d7183cfb",
-    "png_sha256": "ee7e2987d36d12cab29e6b6e255e7310c48ddb929a77c65680388546d7275418",
+    "pdf_sha256": "87ae787fccd1e5588ced30239cff5bab86b15edc5c0c5694348473e1bacb12ab",
+    "png_sha256": "d0edfb1f1f354b7841aa5b1d1395bd3a107631a2ad919490e51eb4b9820e3f76",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-c1_unit02-ein-foto-ohne-datum.pdf": {
-    "pdf_sha256": "0946af75f6b43f9cf2c44fd9139127781b3961ad658723aa91f406c3b9e6bde8",
-    "png_sha256": "e13aa921f727b65f5370a295970724f09e3609d92963f7931a5e514b92c2c6c2",
+    "pdf_sha256": "6244953c2ed160e672f52784ed23686266377a975a7c552695ff373d46f125cb",
+    "png_sha256": "ef0c7c88a4bc9b6cc4938a7b90236cb51e717249f8dfaf708b0dd6fd6fa39f71",
     "standard": "1000px",
     "width": 1000
   },
@@ -4980,14 +4980,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-c1_unit08-was-bei-einer-kuerzung-verloren-gehen-darf-teacher.pdf": {
-    "pdf_sha256": "90edba0b2c931bb10ac598275c33e7f619f2c5a977785cf0c9dd9424eb51ee2b",
-    "png_sha256": "9cf35ec9c909cad48deebcfd2e58e5661af40b8d06d18764f01425e3b0dc4f52",
+    "pdf_sha256": "a75cd09fd21b5d34951f348f34277d4b4b26b19472d1797a040b478ec0ee8c6b",
+    "png_sha256": "ca791c6395094ea657f7b948d4982e0f0a2bd3dfc66be594b53207506627c150",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-c1_unit08-was-bei-einer-kuerzung-verloren-gehen-darf.pdf": {
-    "pdf_sha256": "ee27974dc9726a869397491a23f35ff8ea8663be8e992b0f723b1e2707699d52",
-    "png_sha256": "691d08cfa049b01ca70502b34b7ce1d4b23140dd082d7cadda2197f292b037b3",
+    "pdf_sha256": "904b62ef2a540cb80fd6ccc7f90c5743fab5a62326aa574b49aaebb3241619e4",
+    "png_sha256": "c77b48f73ccb87b1a444bc1f56c1e92e8db48285a22a4dc5387140078645477e",
     "standard": "1000px",
     "width": 1000
   },
@@ -5232,26 +5232,26 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl06_unit05-das-falsche-ticket-teacher.pdf": {
-    "pdf_sha256": "969f118d730bf4c89b3d7ece4a423f6706ead2b0e974700b8cac4cd07379857b",
-    "png_sha256": "82b3c5616de43444e88c742083659b3ee1221d7ddb2dff1161e7d2732e8805f7",
+    "pdf_sha256": "7bf9ed20602a99c384251e85578d923c83168502271b8565b4e4ad2d15e9cb5d",
+    "png_sha256": "763b71356507551090ead8b930320d5d20b8088269ad5db9c0567978c3e73df4",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl06_unit05-das-falsche-ticket.pdf": {
-    "pdf_sha256": "6baadd97b1064d053ee888c355b560db0c0c659ba8d0d7df653c2564109fb4f8",
-    "png_sha256": "22102290fe7265465b48a16e2edacfed391f5b56ad44f2372508648889ba683a",
+    "pdf_sha256": "ed83d8ad3c54dbe9509b0d83f367b42df1277bd62779653f4312111251ee31a8",
+    "png_sha256": "7975e931809ef2a8eb0f2406bde2e360ece793663d59f4ddf17d79d70728883d",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl06_unit06-eine-burg-aus-pappe-teacher.pdf": {
-    "pdf_sha256": "e4076200532739d96392d7d8412deb8d6e80788604db89960625d2e4bda45008",
-    "png_sha256": "d4437fe0417a629aec709cef68f6549abadb612164058a551d11a07e29aad3ee",
+    "pdf_sha256": "2bb9cc0415bd8a2e53915b122d928988951c767ef6e60dc2b5bb7f175f8dca80",
+    "png_sha256": "52eb86553ce4bc87231e264dca0f61ffcea7b2bb977eff9adb54210513772213",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl06_unit06-eine-burg-aus-pappe.pdf": {
-    "pdf_sha256": "865cf0b2dabe6484283ea6336b2c47337d7bc55552f9a4ba10bb451d5ba4fae3",
-    "png_sha256": "fc8ffd7b6eb9d14f1cc877ee372403f1607e091fcd6decdebeff8046f910d43c",
+    "pdf_sha256": "7c2a8dfa5c18f91568dd3fbd3600031a30fbf42129ff28ed2c26ce4417a41748",
+    "png_sha256": "3b0cef3deffff59f4984b2478d8f25fde1d9b63148f15249f3f5e84907690c1a",
     "standard": "1000px",
     "width": 1000
   },
@@ -5328,14 +5328,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl07_unit01-geraeusche-sammeln-teacher.pdf": {
-    "pdf_sha256": "9dd39228bd86f61f51fec8f1724e8e44bf049b8618f03454fc324c8dd21087ce",
-    "png_sha256": "8ae6bc33227b3f783a65c603b1b95e6dcfd0b8194fc87e21ff8356963696a563",
+    "pdf_sha256": "9edad551e80995505c8b28282dae035aee98a107020ea175b238459da0b13f54",
+    "png_sha256": "e0593bcb07ebd8532b833f03f6d3a2459539fea9a04be39b7c382a61502782e1",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl07_unit01-geraeusche-sammeln.pdf": {
-    "pdf_sha256": "5bb13738373305fd2cfafdde8fe73618451874ac5fabf63154cd19179f2d2d07",
-    "png_sha256": "9c374468efe628bf4ce3c24a2bc43093c52a70b4b140a59762daed781287cc38",
+    "pdf_sha256": "4fbc2ea4ad0baa918355069c9eb6e91d937aa42825b7b8c85c5860d90f383a95",
+    "png_sha256": "5aca865914a55058ecbb80c2ce82c2f20b8f96fe140f4acbde013d75aec85001",
     "standard": "1000px",
     "width": 1000
   },
@@ -5568,14 +5568,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl08_unit09-die-spur-im-text-teacher.pdf": {
-    "pdf_sha256": "7a45daae9316d0aa5dce61cdf52f20857f57a9272243474dc872b2043db5956a",
-    "png_sha256": "7330f8d6d6299013a68e2b5dd4a3a4b59fe4a632dce3fb0680cbf905d9155739",
+    "pdf_sha256": "c3d92191b3d7778d09cdab0962b9cbc7be6a8d9ee5916decc8b379456964e49b",
+    "png_sha256": "1ab7ee32e7e1d3ba9f1a056df9da7b4df1139aafb20fb79c41d5d44d32adcb97",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl08_unit09-die-spur-im-text.pdf": {
-    "pdf_sha256": "906457098c92a46dfd9a38629c57db40e2c305055ef4f06e9483aea083ee4686",
-    "png_sha256": "e1b6c476dd5578f6ca242f5ac391df6e870d96a8fec9b87eaa89b80cdb03275b",
+    "pdf_sha256": "27847c2db4c5730b9de9752ddb82aefea7b59fe07bd623552257615f7af00d42",
+    "png_sha256": "2e00f8eb09143f3757b4d834a1276d90500e94dcc717a47955cb731a4f354eb0",
     "standard": "1000px",
     "width": 1000
   },
@@ -5616,14 +5616,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl09_unit01-eine-zeitung-fuer-alle-teacher.pdf": {
-    "pdf_sha256": "2505f706cd00f0011e169d175b5bf6735a919b7b27b0f400a1e7f9f0cedad447",
-    "png_sha256": "1398860d2e286d9998b0014f4dfcdfa6f504b0c6f86782aa2187d1dc46d2d3eb",
+    "pdf_sha256": "ad0c5a70793ad6013fedc3469618078f2d92decaca05b4b5ae07834884a7742a",
+    "png_sha256": "994073bf4ebb762bd4853a26418aaad35a155d40129e242737359cd37f60b358",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl09_unit01-eine-zeitung-fuer-alle.pdf": {
-    "pdf_sha256": "4f9ade9eca60f54f82a56d3af74b3cdfba3d0483468fb81a32ee1d7194788b38",
-    "png_sha256": "45921d4553a8d2fd82c8a03147898b73995943e1230847a6b25cfce06e61a3fd",
+    "pdf_sha256": "fbd216e8b0453376eda4ccc96b411a404cf9d501b9a02087d10d6683facfd7ca",
+    "png_sha256": "cd1f8d0149ddc044c95d0845fcf61f2c81773ba3f46bada2e723edfaeecae2f0",
     "standard": "1000px",
     "width": 1000
   },
@@ -5724,14 +5724,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl09_unit10-ein-leser-meldet-sich-teacher.pdf": {
-    "pdf_sha256": "d789d098872f4e44b72d067fefe66f2cc25561f36d171f933fb44229f8825481",
-    "png_sha256": "5471e080e9204880b6c359b3040b3ae87f6e00da5423c3499e8e2e6f15972cf8",
+    "pdf_sha256": "ca7244295d788eff545a2c5bd38e1a942326aad877ed2c35a5d778b252f7cdf5",
+    "png_sha256": "1ac83c1ea1a6125efb70b14dc9301d32d3740f53fa18828e67849b1249fa81fe",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl09_unit10-ein-leser-meldet-sich.pdf": {
-    "pdf_sha256": "4f15ae33296c34e7580c6404908753cb0656308043fa911b4cfa641504474e63",
-    "png_sha256": "34f4653a770df87a376fb1aa59cd8827a8fefcb246d380ce306d36ba4f451bb1",
+    "pdf_sha256": "2c1b736438c6997ef3405c7530f461194a87b9857b3d25dd149796a5b9384dbf",
+    "png_sha256": "d10d6a9f211db2774a68b3b101f828a3947588ea2fd4b8bf470363a8b6fd89a1",
     "standard": "1000px",
     "width": 1000
   },
@@ -5808,26 +5808,26 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl10_unit05-der-zweite-brief-teacher.pdf": {
-    "pdf_sha256": "56ded21a5b59e94e1a283278bc62dbbdecf3a0f79f716ccfb759a4d3998da590",
-    "png_sha256": "2c85b475f278270f673d714658b5dbe0b01b392489a63e9eb6526db9f3333c41",
+    "pdf_sha256": "5b66cbad1daa4c11fc5b667af564360d00195728aaa68db42855883853f0ac13",
+    "png_sha256": "b42cb2f1d734956f725693c32fd5bbbe1cd234b3968fe7f3ad396a880e096961",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl10_unit05-der-zweite-brief.pdf": {
-    "pdf_sha256": "fa4b4bd211f1936c6bd9134d974ee15548924a878bf6b98683b96a46517988ab",
-    "png_sha256": "d0566849e59d36e52683f10e7a84f5f85cf136dad128e7c09bfed2fb0e0bebf0",
+    "pdf_sha256": "cfdd5114fe52645c7fa2c35acfb5caca83d9f9244b27547dbb0315d358b3ebb6",
+    "png_sha256": "5ca76a1a40fbda8968c366ec07300c4e9e9c4d30452098518dfd9afe7ed773a4",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl10_unit06-die-ausgelassene-stunde-teacher.pdf": {
-    "pdf_sha256": "c0436a9930687c53671481b2ea26360fc37c13a9cd87402391c1bb724fd079f1",
-    "png_sha256": "aadce239a0e93d7024bf3376346b6440dfed529e075a63d080d815cc4a0df8bb",
+    "pdf_sha256": "9a90b08aaa112238ff3a740b0de1dbacd8612c34b0421149d6f961d2497c5fb6",
+    "png_sha256": "602b3fc298c7a7250933ae7a2bd8039554a3b0e64378b4fa443e237c1012b4f9",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl10_unit06-die-ausgelassene-stunde.pdf": {
-    "pdf_sha256": "f8185e32ecb04d07893c00e2373a609d9dd27016503417642e518bc15bfc0d31",
-    "png_sha256": "602329edff3036a915bf346bd546f08ca0aa7c96fb3c360b6c36be2e1f1f2528",
+    "pdf_sha256": "53cbfb912313a6ac26ad2ef3c782c20ffc7a9000ad609795a7b414ff72e69e0b",
+    "png_sha256": "1d283734d38e36c67a43b0c29f963c19fe3153e93e7e7c13cbfa1d781b844c83",
     "standard": "1000px",
     "width": 1000
   },
@@ -5916,14 +5916,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl11_unit02-zwei-minuten-im-rat-teacher.pdf": {
-    "pdf_sha256": "fe26f24443cf7edc93c4c5e464a044a34eacd2c70c876b4e27e35510e5aec508",
-    "png_sha256": "1566152792f3b7aaf96fee55585fb28e1feb9c8c7ac056bd46a00240bc492223",
+    "pdf_sha256": "aaf7eb7f8eef898247cc2b6edfa30d4a618bb8cb28cc66454864080a6f98e33c",
+    "png_sha256": "9fe3792beb49e24b14521f1977eb9cd51aa6ce25aa5378a0899aed04823e48d0",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl11_unit02-zwei-minuten-im-rat.pdf": {
-    "pdf_sha256": "b44ee39244e6f9bba4be4428ebe0bf516424abc5815d712f9f27eb178065e984",
-    "png_sha256": "0c70bcc4a5195851bd87b33bfe0dd340342242b7370582b5b80b8be50156a11a",
+    "pdf_sha256": "fa84282dfd59bdf843062909c34b7339b4eabe724faf29164da62277501a7c14",
+    "png_sha256": "2187b2ce3713c91bdead2de5bc96d74365425667579c032c6ab00f149c7d2501",
     "standard": "1000px",
     "width": 1000
   },
@@ -6060,14 +6060,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl12_unit02-ein-name-auf-zwei-karten-teacher.pdf": {
-    "pdf_sha256": "8aa2adfd151740905e8f9f2e9e7de4073451275e7ab073778479bea7b26526bc",
-    "png_sha256": "20cee1615c5b343a8b41ed77cded3589add88592e2ac11d92ccff31c9447de6e",
+    "pdf_sha256": "82fc4c2fbb3ee24f158819c6b7679b8f2cb9998535870c3f539fc9463e56e6e0",
+    "png_sha256": "5ccfee795173671dec007f8de552f8de44d747c811720d0fe1e98f9c2ed93d9c",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl12_unit02-ein-name-auf-zwei-karten.pdf": {
-    "pdf_sha256": "b73e390a3b997c0988b806ee313cc4ddd5dd929090b977dc888376c452b988b6",
-    "png_sha256": "64106f3bb13ba4d8e169ad0794b57cc6712115c5119491ebc565b16969625aa4",
+    "pdf_sha256": "624625617cfb38b20e729a7b2b9ae0027d157864397ff9e1607c0a6b583823fb",
+    "png_sha256": "58ad9a2386c6ffa49457621e68a590c96ad7fbe2b3d7993a4cb660f6da5230b9",
     "standard": "1000px",
     "width": 1000
   },
@@ -6180,14 +6180,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl12_unit12-was-wir-weitererzaehlen-teacher.pdf": {
-    "pdf_sha256": "bce23d189761f2fc78578767b9ff7abf31b31595f08eca96b4d76a04a32bce86",
-    "png_sha256": "a12563ea47a0e3cc9c2856cd0cbcd80b4a6360de91d2d2c66bf52975214d99d7",
+    "pdf_sha256": "cd99adbf944635620cc0336265b68c15e7ad09aba688f764f4a77c90119df222",
+    "png_sha256": "3c6cd11d574fcc6c9dcbbbced0db858c313e11038d4396970d54c0d466fb720b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl12_unit12-was-wir-weitererzaehlen.pdf": {
-    "pdf_sha256": "f8f0cb6937cad9ffa52c323262daf1b1591dea197b25ba2e320bc7df7a6821e9",
-    "png_sha256": "20a62412547ea106aaeaefc1fdb852221e82c4431aa45e12c11973652aa3115a",
+    "pdf_sha256": "bc444cafb47c64810dbf28bd87f01861a51677339e4fccb204b20e5a0225dfc2",
+    "png_sha256": "4e764faf2255f6a194fc2bd4c27b812d0dd656b42f06128a59b33e8585d77706",
     "standard": "1000px",
     "width": 1000
   },
@@ -6252,14 +6252,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl13_unit06-die-karte-mit-der-mitte-teacher.pdf": {
-    "pdf_sha256": "733a71f80d59fe2242f8389839b0dc5a860af588d9c885eb01df41482a240142",
-    "png_sha256": "d1ac367f57b6f3ba718f34537d67070f986373ac3e01a9f6d2c5d5546daca556",
+    "pdf_sha256": "2d21608221fc43097ba1a64afdff00e1bb70f6d7efb88134acb7142636e9dce1",
+    "png_sha256": "4a4fdf36122ec9dc8b4ade6ccc1b609f771dc689fc2631a21b65482211535374",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl13_unit06-die-karte-mit-der-mitte.pdf": {
-    "pdf_sha256": "c1c3ca7649107f0239290f21731861f80d7d108493a2800229dc09a262b0edc9",
-    "png_sha256": "98c47741b5cd3167a7fcad610886ea4321b9d86b5f426afe0c03c50b75c6f1c7",
+    "pdf_sha256": "d9cbcfcedb9f8ed0b92b52d50a0d07e00b239f7eb44a3a70889cdbb6d0b01f88",
+    "png_sha256": "10063bd8c93159186ae2871a4d9041801ef599552d4724635d9c8976c124ebaa",
     "standard": "1000px",
     "width": 1000
   },
@@ -6312,14 +6312,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl13_unit11-eine-unerwartete-rueckfrage-teacher.pdf": {
-    "pdf_sha256": "3e254bba949ba2e835c57c08bd5ee7d46247692e1246d82b24bf19d100cd6d16",
-    "png_sha256": "345660468dd92582d16f508e1756e9de37052e592c3c6a850bccaf34c37827ab",
+    "pdf_sha256": "f3a35c3c80a1b4d83e2202adf5c0f92fd77c93105c191847d95520a3080e0e71",
+    "png_sha256": "2937644186b59b1a97ed99548194b0d5902778a478b8fc7bd583b056a2590d96",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e-kl13_unit11-eine-unerwartete-rueckfrage.pdf": {
-    "pdf_sha256": "ae2cb42890753b864ae982d8f07a8b1d7f046284f480c6da4bed5b2013137800",
-    "png_sha256": "29fa4b39e87a1aea5bc567bc2710bf2421901237fdb2d0d5b323c91ac0eee402",
+    "pdf_sha256": "8aac26551834326500649ab911ee93c419c7fc24296d24feca76922d5ebeea9a",
+    "png_sha256": "25938521126da227a3fa050ef7aa0bb02a94d2dbd883fc0b5aadde8ce20fa9ad",
     "standard": "1000px",
     "width": 1000
   },
@@ -6648,14 +6648,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl07_unit03-zeltplatz-am-hang-teacher.pdf": {
-    "pdf_sha256": "2deebbbfa10347c3f4144e743b60cf185d0b70a39f932534d733faac008513d5",
-    "png_sha256": "6fd8d2ec4c3ef9f44cdb75b821838a2d76de77df88648664c4f647d6968ff510",
+    "pdf_sha256": "4a1cd65be169b03783e58b68bf28b16d08a816d6f9501f240a466e95d0050575",
+    "png_sha256": "f763627c4ea2fff6425a8ee3fda25ec8363a2dc8c8fea20e63ed342a0e436170",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl07_unit03-zeltplatz-am-hang.pdf": {
-    "pdf_sha256": "ca63470311c7e9a9f0d462ac0a9fc37ac770545850b4f58afe55a71b60fc4b46",
-    "png_sha256": "44425208e651a3b5632d8df60df94a9241c3323452cd077f1dd068a97388d3c7",
+    "pdf_sha256": "9dbfce41c18932b6efadaac7113b497ac5c1edc111226696f7f8761074664279",
+    "png_sha256": "104b9d77cac013ca2d5b091c111e97a18380dcffa8893a46f9235149a9b27e2c",
     "standard": "1000px",
     "width": 1000
   },
@@ -6852,14 +6852,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl08_unit08-die-werkstatt-oeffnet-teacher.pdf": {
-    "pdf_sha256": "de9c126d8f6ef5052284b78223b550ccb8aa5f5e769e1bb0d61fe1b9fed6f813",
-    "png_sha256": "358f2bfd9a798ccc317ba7295432055c263948ba5351a866216122f806043a39",
+    "pdf_sha256": "8418cdb312485b7333bc120e3a62816046950c0d05e235ab35cc3aa46a970290",
+    "png_sha256": "31bf80fdfdf9831ff86bfa1af53e6cf21d5aa727af7b4ad9d6b96a45e4aab52a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl08_unit08-die-werkstatt-oeffnet.pdf": {
-    "pdf_sha256": "7a0184e0e144afd20cc9aec26ff6a8cd8c9ec60d70817c1970078efec69d5dc6",
-    "png_sha256": "ae24aea48e394680c81e5f2ec118dd9dd0531282bc6e7962447c22198db37e95",
+    "pdf_sha256": "8d214c37bb57c0f752d44b935d0b2d3c8361462840f8e542aa107e65840fc59f",
+    "png_sha256": "01df2f9c8f62fefa9dcee1cd970c238565a2fae2230610b78e72a569872f7d12",
     "standard": "1000px",
     "width": 1000
   },
@@ -6960,14 +6960,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl09_unit05-puenktlich-mit-gepaeck-teacher.pdf": {
-    "pdf_sha256": "da7d7eabd5271d32c51962e28e861a544e665584970968a66afd5adbefa6f9d0",
-    "png_sha256": "3b1edd88e63f9d64cfc66ca23ead9b62a7be46af22f2c83d2dea0d8d3bdbcff9",
+    "pdf_sha256": "75dac559c93f1770cb9e2e2b0aeb5e4771ddee7dd3db4e6c708f11cfc1680e56",
+    "png_sha256": "d5d733a049d52793de3ae303589141e1d965080a6c09fd38cc51915b9ea22e15",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl09_unit05-puenktlich-mit-gepaeck.pdf": {
-    "pdf_sha256": "17fe9ea00087b1e916e970fa80fd1457132140128d4eedb1f886714522c3544a",
-    "png_sha256": "9ffae413bf96b69418ee0dbf469c47d7d1dae1408131b1c9260073f7d9146993",
+    "pdf_sha256": "76ffecee3fdfafb5e167d6eea815ab4dffd1a1cb72144beae7c7003bf8b9f2fb",
+    "png_sha256": "05570014671f9b224124d9020190e1337496ea22d90d11b6e37b8b9e926d1e1a",
     "standard": "1000px",
     "width": 1000
   },
@@ -7020,14 +7020,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl09_unit10-was-im-bericht-fehlt-teacher.pdf": {
-    "pdf_sha256": "d979e708bc0c69fbdd29c45f265b3d9d23cec6f95b78bee5bf0c3f639f3eda62",
-    "png_sha256": "fbccae6544c79017d4acfa5035c83e2dcefa49f9eac4f2b6aa0320a715a80acc",
+    "pdf_sha256": "3d990b2ced8faceaf4cba71aa76c239991ba6983e531be4d48a09348f3be2a7b",
+    "png_sha256": "3eb774fa22f3fda1856d3fed8ac5248fbfd2e8c9f0788c8de99f02243aeedb7a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl09_unit10-was-im-bericht-fehlt.pdf": {
-    "pdf_sha256": "d1d9d2f8a7ae7d7beb926b277b90eaeae0c93ebc096624b50b494d8362b79255",
-    "png_sha256": "1d39499dd243a5116e2b413f4dcd9f594d2331343c83c8c3b8464f1baaa20e3a",
+    "pdf_sha256": "7fb319cc51dd3b36ecb744e7eb12672e95b828beb74f8f4a012a7ab67c4f1d7b",
+    "png_sha256": "dc5c2324eaed6265953dcab45f5dafdbc89776fe6bb4977ff005628e738c9628",
     "standard": "1000px",
     "width": 1000
   },
@@ -7080,14 +7080,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl10_unit03-der-weg-zur-halle-teacher.pdf": {
-    "pdf_sha256": "870e898ae00694b37bf855909811afb6e7a8226244bcd2eef59eeb526a8dc3ee",
-    "png_sha256": "785fb397f123a5e2738143b13ac88044be9c06c39ffd102d5726c71eae3e7e41",
+    "pdf_sha256": "393b7f7b0c06f4f65f776a7f2e7c540cc889d48620014bf01c0100c6db67fc8b",
+    "png_sha256": "bc1d9e963ad8bedb1a09e3f63997d17f3c481ae5a48ed533581ea2bda76760cb",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm-kl10_unit03-der-weg-zur-halle.pdf": {
-    "pdf_sha256": "8079fa02f52486bfe10ed9450dc6e2e0c58426808c212ec84dc4de2ef43630fb",
-    "png_sha256": "c1c80a51a64a2b59bec01a31384abf105becd2ae0a43701d1abf13f0a9146145",
+    "pdf_sha256": "fa388cbe209898636d7976bd48f3ee497c1040a2e59e7412829016de0926d80d",
+    "png_sha256": "672fbf59550b6adb4a4c307da9b8f1a6644653cd9f7d929d2abdbe0aa7a9a009",
     "standard": "1000px",
     "width": 1000
   },

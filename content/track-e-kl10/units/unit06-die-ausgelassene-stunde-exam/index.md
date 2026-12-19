@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-En syerske syr en knapp på et fremmed frakk om kvelden før hun reiser. Etter et tydelig avbrytelse kjører toget allerede. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin. Frakken blir igjen på stasjonen. I veska ligger en ubrukt billett.
+En syerske syr en knapp på en annens frakk om kvelden før hun reiser. Etter et tydelig avsnittsskille er toget allerede i fart. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin. Frakken blir igjen på stasjonen. I veska ligger en ubrukt billett.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

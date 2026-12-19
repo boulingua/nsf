@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Vi samler typiske lyder til skolen. På den første opptaket hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd. Det kommer fra vinduet. En dansegruppe øver akkurat i gangen.
+Vi samler typiske lyder til skolen. På det første opptaket hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd. Det kommer fra vinduet. En dansegruppe øver akkurat i gangen.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

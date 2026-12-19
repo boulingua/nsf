@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-I den første utkastet står det tre ganger at arbeidet var interessant. Læreren min spør om et konkret eksempel. Jeg sammenlignet adressene for en levering og fant to feil. En feil gjaldt postnummeret. Listen ble endret før utsendelsen.
+I det første utkastet står det tre ganger at arbeidet var interessant. Læreren min spør om et konkret eksempel. Jeg sammenlignet adressene for en levering og fant to feil. En feil gjaldt postnummeret. Listen ble endret før utsendelsen.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

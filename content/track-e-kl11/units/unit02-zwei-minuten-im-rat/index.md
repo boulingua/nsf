@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Im Parlament sprechen“ auf dem Lernblatt an. Falls d
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-En representant for ungdomsinitiativet fikk to minutter til sin uttalelse i bystyret. Formannen avbrøt henne tre ganger med spørsmål om saksbehandlingen. I protokollen fremstår hennes innlegg som en sammenhengende avsnitt. Det ordrette protokollen nevner avbrytelsene én for én, mens den utgitte kortversjonen kun oppgir resultatet. Taletiden ble ikke stoppet.
+En representant for ungdomsinitiativet fikk to minutter til sin uttalelse i bystyret. Formannen avbrøt henne tre ganger med spørsmål om saksbehandlingen. I protokollen fremstår hennes innlegg som et sammenhengende avsnitt. Den ordrette protokollen nevner avbrytelsene én for én, mens den utgitte kortversjonen kun oppgir resultatet. Taletiden ble ikke stoppet.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-En representant for ungdomsinitiativet fikk to minutter til sin uttalelse i bystyret. Formannen avbrøt henne tre ganger med spørsmål om saksbehandlingen. I protokollen fremstår hennes innlegg som en sammenhengende avsnitt. Det 〔 … 〕 protokollen nevner avbrytelsene én for én, mens den utgitte kortversjonen kun oppgir resultatet. Taletiden ble ikke stoppet.
+En representant for ungdomsinitiativet fikk to minutter til sin uttalelse i bystyret. Formannen avbrøt henne tre ganger med spørsmål om saksbehandlingen. I protokollen fremstår hennes innlegg som et sammenhengende avsnitt. Den 〔 … 〕 protokollen nevner avbrytelsene én for én, mens den utgitte kortversjonen kun oppgir resultatet. Taletiden ble ikke stoppet.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

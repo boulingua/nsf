@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Eine Arbeitsanweisung erklären“ auf dem Lernblatt a
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-For den nye verkstedet skriver vi en kort instruksjon. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv. Kassene står nede i skapet.
+For det nye verkstedet skriver vi en kort instruksjon. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv. Kassene står nede i skapet.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-For den nye verkstedet skriver vi en kort 〔 … 〕. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv. Kassene står nede i skapet.
+For det nye verkstedet skriver vi en kort 〔 … 〕. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv. Kassene står nede i skapet.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

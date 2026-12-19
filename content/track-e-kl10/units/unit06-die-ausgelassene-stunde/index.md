@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Die Novelle besprechen“ auf dem Lernblatt an. Falls 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-En syerske syr en knapp på et fremmed frakk om kvelden før hun reiser. Etter et tydelig avbrytelse kjører toget allerede. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin. Frakken blir igjen på stasjonen.
+En syerske syr en knapp på en annens frakk om kvelden før hun reiser. Etter et tydelig avsnittsskille er toget allerede i fart. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin. Frakken blir igjen på stasjonen.
 {{< /tl >}}
 
 Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls eine Reihenfolge unklar bleibt, verbinde die Ereignisse mit einer gestrichelten Linie.
@@ -77,7 +77,7 @@ Zeichne einen Zeitstrahl. Trage nur Ereignisse ein, die du belegen kannst. Falls
 **Aus dem Text**
 
 {{< tl block >}}
-En · hun · den · stasjonen
+En · reiser · den · stasjonen
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-En syerske syr en knapp på et fremmed frakk om kvelden før hun reiser. Etter et tydelig avbrytelse kjører toget allerede. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin. Frakken blir igjen på 〔 … 〕.
+En syerske syr en knapp på en annens frakk om kvelden før hun reiser. Etter et tydelig avsnittsskille er toget allerede i fart. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin. Frakken blir igjen på 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

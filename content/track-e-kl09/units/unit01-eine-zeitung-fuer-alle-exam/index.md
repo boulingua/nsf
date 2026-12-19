@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig. Det første forkortelsen står for ungdomssenter. Avisen kommer ut i to kolonner.
+Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig. Den første forkortelsen står for ungdomssenter. Avisen kommer ut i to kolonner.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

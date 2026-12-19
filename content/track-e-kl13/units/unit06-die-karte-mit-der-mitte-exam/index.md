@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder regelmessig så snart visningen zoomes ut. Rækkefølgen avhenger også av den siste søket. Det vises maksimalt ti treff. En alternativ visning sorterer etter avstand.
+Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder regelmessig så snart visningen zoomes ut. Rækkefølgen avhenger også av det siste søket. Det vises maksimalt ti treff. En alternativ visning sorterer etter avstand.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

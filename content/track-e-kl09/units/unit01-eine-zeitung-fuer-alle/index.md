@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Eine Zeitung erklären“ auf dem Lernblatt an. Falls 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig. Det første forkortelsen står for ungdomssenter.
+Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig. Den første forkortelsen står for ungdomssenter.
 {{< /tl >}}
 
 Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zögerst. Suche für beide den kürzesten brauchbaren Beleg.
@@ -77,7 +77,7 @@ Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zöge
 **Aus dem Text**
 
 {{< tl block >}}
-Den · er · forkortelser · ungdomssenter
+Den · Tittelen · forkortelser · ungdomssenter
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig. Det første forkortelsen står for 〔 … 〕.
+Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig. Den første forkortelsen står for 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Zu Fuß durch mein Viertel“ auf dem Lernblatt an. Fa
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Start ved bussholdeplassen. Gå forbi bakeriet. Snu til venstre ved det røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.
+Start ved bussholdeplassen. Gå forbi bakeriet. Snu til venstre ved den røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Start ved bussholdeplassen. Gå forbi bakeriet. Snu til 〔 … 〕 ved det røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.
+Start ved bussholdeplassen. Gå forbi bakeriet. Snu til 〔 … 〕 ved den røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

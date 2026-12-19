@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Neue Stimmen auf alten Karten“ auf dem Lernblatt an.
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Et atlas registrerer en sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt. Skissen har ingen målestokk.
+Et atlas registrerer et sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt. Skissen har ingen målestokk.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -77,7 +77,7 @@ Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirku
 **Aus dem Text**
 
 {{< tl block >}}
-Et · Alter · Forlaget · målestokk
+Et · samme · Forlaget · målestokk
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Et atlas registrerer en sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt. Skissen har ingen 〔 … 〕.
+Et atlas registrerer et sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt. Skissen har ingen 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

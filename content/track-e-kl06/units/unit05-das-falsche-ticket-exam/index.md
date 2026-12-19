@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Togen mitt går om en halv time. På billetten står det Lindental. Medarbeideren skriver ut en ny billett.
+Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Toget mitt går om en halv time. På billetten står det Lindental. Medarbeideren skriver ut en ny billett.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

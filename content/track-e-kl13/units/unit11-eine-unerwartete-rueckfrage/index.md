@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Mündliche Prüfung durchspielen“ auf dem Lernblatt 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir et uoppdaget samtale mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde. Passasjen begynner uten kildehenvisning.
+I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir en samtale han ikke selv var vitne til mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde. Passasjen begynner uten kildehenvisning.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -77,7 +77,7 @@ Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirku
 **Aus dem Text**
 
 {{< tl block >}}
-det · Eksaminatoren · han · kildehenvisning
+det · peker · personer · kildehenvisning
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir et uoppdaget samtale mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde. Passasjen begynner uten 〔 … 〕.
+I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir en samtale han ikke selv var vitne til mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde. Passasjen begynner uten 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

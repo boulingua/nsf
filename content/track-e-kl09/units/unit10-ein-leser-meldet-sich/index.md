@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Eine Zeitung kritisch lesen“ auf dem Lernblatt an. F
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-En leser av utgaven på nett viser oss en feil. Den gamle artikkelen nevner kirken som møtested for vandregruppen. På den nye kartet er derimot skolen markert. Vi sjekker de to versjonene. Kartet kom ut en uke senere.
+En leser av utgaven på nett viser oss en feil. Den gamle artikkelen nevner kirken som møtested for vandregruppen. På det nye kartet er derimot skolen markert. Vi sjekker de to versjonene. Kartet kom ut en uke senere.
 {{< /tl >}}
 
 Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zögerst. Suche für beide den kürzesten brauchbaren Beleg.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-En leser av utgaven på nett viser oss en feil. Den gamle 〔 … 〕 nevner kirken som møtested for vandregruppen. På den nye kartet er derimot skolen markert. Vi sjekker de to versjonene. Kartet kom ut en uke senere.
+En leser av utgaven på nett viser oss en feil. Den gamle 〔 … 〕 nevner kirken som møtested for vandregruppen. På det nye kartet er derimot skolen markert. Vi sjekker de to versjonene. Kartet kom ut en uke senere.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

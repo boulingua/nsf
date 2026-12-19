@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Mit dem Rucksack in den Zug“ auf dem Lernblatt an. F
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Jeg må besøke tante min på lørdag. En enkeltbillett koster ni pund. En tur- og returbillett koster fjorten. Den tregere toget er billigere etter ti, men tante min henter meg ved ni. Jeg vil reise hjem på kvelden. Finnes det en tur- og returbillett for det tidlige toget?
+Jeg må besøke tante min på lørdag. En enkeltbillett koster ni pund. En tur- og returbillett koster fjorten. Det langsommere toget er billigere etter ti, men tante min henter meg ved ni. Jeg vil reise hjem på kvelden. Finnes det en tur- og returbillett for det tidlige toget?
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Jeg må besøke tante min på lørdag. En enkeltbillett koster ni pund. En tur- og returbillett koster fjorten. Den tregere toget er billigere etter ti, men tante min henter meg ved ni. Jeg vil reise hjem på kvelden. Finnes det en tur- og returbillett for det 〔 … 〕 toget?
+Jeg må besøke tante min på lørdag. En enkeltbillett koster ni pund. En tur- og returbillett koster fjorten. Det langsommere toget er billigere etter ti, men tante min henter meg ved ni. Jeg vil reise hjem på kvelden. Finnes det en tur- og returbillett for det 〔 … 〕 toget?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

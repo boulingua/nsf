@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Kopfhörer und Smartphone“ auf dem Lernblatt an. Fal
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Vi samler typiske lyder til skolen. På den første opptaket hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd. Det kommer fra vinduet.
+Vi samler typiske lyder til skolen. På det første opptaket hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd. Det kommer fra vinduet.
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Vi samler typiske lyder til skolen. På den første 〔 … 〕 hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd. Det kommer fra vinduet.
+Vi samler typiske lyder til skolen. På det første 〔 … 〕 hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd. Det kommer fra vinduet.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-En leser av utgaven på nett viser oss en feil. Den gamle artikkelen nevner kirken som møtested for vandregruppen. På den nye kartet er derimot skolen markert. Vi sjekker de to versjonene. Kartet kom ut en uke senere. Gruppen bekrefter skolegården.
+En leser av utgaven på nett viser oss en feil. Den gamle artikkelen nevner kirken som møtested for vandregruppen. På det nye kartet er derimot skolen markert. Vi sjekker de to versjonene. Kartet kom ut en uke senere. Gruppen bekrefter skolegården.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

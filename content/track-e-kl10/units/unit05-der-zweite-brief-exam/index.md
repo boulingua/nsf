@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren sin hvordan han ventet ved den samme døra. Leserne får vite klokkeslettet, men aldri navnet på huset. Begge stemmene virker oppriktige. Brevene er datert samme dag. Den første konvolutten har et feil husnummer.
+«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren hvordan han ventet ved den samme døra. Leserne får vite klokkeslettet, men aldri navnet på huset. Begge stemmene virker oppriktige. Brevene er datert samme dag. Den første konvolutten har et feil husnummer.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

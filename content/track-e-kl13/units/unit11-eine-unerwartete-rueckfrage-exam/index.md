@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir et uoppdaget samtale mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde. Passasjen begynner uten kildehenvisning. Et forord betegner teksten som en litterær rekonstruksjon.
+I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir en samtale han ikke selv var vitne til mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde. Passasjen begynner uten kildehenvisning. Et forord betegner teksten som en litterær rekonstruksjon.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

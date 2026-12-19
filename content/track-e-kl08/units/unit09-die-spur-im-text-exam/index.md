@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-I den første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett. Barnet står under et tak. Ferga legger til kai først om kvelden.
+I det første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett. Barnet står under et tak. Ferga legger til kai først om kvelden.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

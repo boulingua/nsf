@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Am Schalter“ auf dem Lernblatt an. Falls du ohne Bil
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Togen mitt går om en halv time. På billetten står det Lindental.
+Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Toget mitt går om en halv time. På billetten står det Lindental.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -77,7 +77,7 @@ Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden 
 **Aus dem Text**
 
 {{< tl block >}}
-Ved · Men · Togen · Lindental
+Ved · Men · Toget · Lindental
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Togen mitt går om en halv time. På billetten står det 〔 … 〕.
+Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Toget mitt går om en halv time. På billetten står det 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

@@ -1004,7 +1004,7 @@
         "nass"
       ],
       "target": [
-        "Etter turen leter vi etter en teltsted. Gresset på skråningen er fortsatt vått.",
+        "Etter turen leter vi etter en teltplass. Gresset på skråningen er fortsatt vått.",
         "Vi reiser teltet ved skogkanten.",
         "Om natten hører vi en ugle."
       ],
@@ -1599,7 +1599,7 @@
         "Platz"
       ],
       "target": [
-        "For den nye verkstedet skriver vi en kort instruksjon. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv.",
+        "For det nye verkstedet skriver vi en kort instruksjon. Verktøyet ligger i kasser med navn på. Hver gruppe rydder opp på plassen sin selv.",
         "Kassene står nede i skapet.",
         "Til slutt teller noen penselene."
       ],
@@ -1741,7 +1741,7 @@
       "target": [
         "Til slutt i prosjektet sorterer vi bilder og tekster. I mappen mangler en rapport om feilene våre. Det er nettopp av dette vi har lært mye.",
         "Vi tar med to utkast.",
-        "Mappen får et innholdsfortegnelse."
+        "Mappen får en innholdsfortegnelse."
       ],
       "topic": "arbeit",
       "slug": "unsere-projektmappe",
@@ -1914,8 +1914,8 @@
         "Fußweg"
       ],
       "target": [
-        "I ruteplanen står det to forbindelser til verkstedet. Den tidlige turen slutter klokken syv på stasjonen. Fra der tar det en kvart time å gå til fots.",
-        "Skiften starter klokken sju og en halv.",
+        "I ruteplanen står det to forbindelser til verkstedet. Den tidlige turen slutter klokken syv på stasjonen. Derfra tar det et kvarter å gå.",
+        "Skiftet begynner klokka halv åtte.",
         "Den senere forbindelsen faller bort på mandager."
       ],
       "topic": "arbeit",
@@ -2089,7 +2089,7 @@
         "Adressen"
       ],
       "target": [
-        "I den første utkastet står det tre ganger at arbeidet var interessant. Læreren min spør om et konkret eksempel. Jeg sammenlignet adressene for en levering og fant to feil.",
+        "I det første utkastet står det tre ganger at arbeidet var interessant. Læreren min spør om et konkret eksempel. Jeg sammenlignet adressene for en levering og fant to feil.",
         "En feil gjaldt postnummeret.",
         "Listen ble endret før utsendelsen."
       ],
@@ -2264,9 +2264,9 @@
         "Stunde"
       ],
       "target": [
-        "Turen til idrettshallen tar tolv minutter med sykkelen. Bussen tar en omvei, men har plass til en hel lag. Om kvelden kjører den bare én gang i timen.",
+        "Turen til idrettshallen tar tolv minutter med sykkelen. Bussen tar en omvei, men har plass til et helt lag. Om kvelden kjører den bare én gang i timen.",
         "Treningen slutter klokken åtte.",
-        "Holtet blir midlertidig flyttet."
+        "Holdeplassen blir midlertidig flyttet."
       ],
       "topic": "umwelt",
       "slug": "der-weg-zur-halle",
@@ -3174,7 +3174,7 @@
         "Stunde"
       ],
       "target": [
-        "Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Togen mitt går om en halv time.",
+        "Ved skranken kjøper jeg en billett til Lindenau. Men på billetten står et annet stednavn. Toget mitt går om en halv time.",
         "På billetten står det Lindental.",
         "Medarbeideren skriver ut en ny billett."
       ],
@@ -3210,8 +3210,8 @@
       ],
       "target": [
         "Til byfestivalen bygger klassen vår en borg av gamle esker. Vi skjærer ut vinduene og maler en bro på gulvet.",
-        "Den høyste tårnet er en meter høyt.",
-        "En vindstøt rører taket."
+        "Det høyeste tårnet er en meter høyt.",
+        "Et vindkast får taket til å bevege seg."
       ],
       "topic": "kultur",
       "slug": "eine-burg-aus-pappe",
@@ -3454,7 +3454,7 @@
         "Kopfhörer"
       ],
       "target": [
-        "Vi samler typiske lyder til skolen. På den første opptaket hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd.",
+        "Vi samler typiske lyder til skolen. På det første opptaket hører man bare fotsteg. Gjennom hodetelefonene mine oppdager jeg senere et svakt bankelyd.",
         "Det kommer fra vinduet.",
         "En dansegruppe øver akkurat i gangen."
       ],
@@ -4154,7 +4154,7 @@
         "Stelle"
       ],
       "target": [
-        "I den første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett.",
+        "I det første avsnittet av en fortelling venter et barn ved kaien. I det siste bærer samme person en tørr paraply, selv om det regner. Klassen leter etter en forklaring. En liten detalj blir ofte oversett.",
         "Barnet står under et tak.",
         "Ferga legger til kai først om kvelden."
       ],
@@ -4295,7 +4295,7 @@
       ],
       "target": [
         "Den nye utgaven av bydelstidsskriftet skal være lettere å lese. Tittelen er allerede svært kort, men første avsnitt inneholder mange forkortelser. Redaksjonen ønsker å beholde innholdet fullstendig.",
-        "Det første forkortelsen står for ungdomssenter.",
+        "Den første forkortelsen står for ungdomssenter.",
         "Avisen kommer ut i to kolonner."
       ],
       "topic": "kommunikation",
@@ -4609,7 +4609,7 @@
         "Versionen"
       ],
       "target": [
-        "En leser av utgaven på nett viser oss en feil. Den gamle artikkelen nevner kirken som møtested for vandregruppen. På den nye kartet er derimot skolen markert. Vi sjekker de to versjonene.",
+        "En leser av utgaven på nett viser oss en feil. Den gamle artikkelen nevner kirken som møtested for vandregruppen. På det nye kartet er derimot skolen markert. Vi sjekker de to versjonene.",
         "Kartet kom ut en uke senere.",
         "Gruppen bekrefter skolegården."
       ],
@@ -4854,7 +4854,7 @@
         "Stimmen"
       ],
       "target": [
-        "«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren sin hvordan han ventet ved den samme døra. Leserne får vite klokkeslettet, men aldri navnet på huset. Begge stemmene virker oppriktige.",
+        "«Du hørte ikke på meg da», skriver Noor. I brevet som følger, beskriver broren hvordan han ventet ved den samme døra. Leserne får vite klokkeslettet, men aldri navnet på huset. Begge stemmene virker oppriktige.",
         "Brevene er datert samme dag.",
         "Den første konvolutten har et feil husnummer."
       ],
@@ -4889,7 +4889,7 @@
         "Entscheidung"
       ],
       "target": [
-        "En syerske syr en knapp på et fremmed frakk om kvelden før hun reiser. Etter et tydelig avbrytelse kjører toget allerede. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin.",
+        "En syerske syr en knapp på en annens frakk om kvelden før hun reiser. Etter et tydelig avsnittsskille er toget allerede i fart. Fortellingen hopper over akkurat den timen da syersken kunne ha forklart avgjørelsen sin.",
         "Frakken blir igjen på stasjonen.",
         "I veska ligger en ubrukt billett."
       ],
@@ -5101,7 +5101,7 @@
       "target": [
         "Den første setningen i en roman lyder: «Da jeg kom tilbake, var stasjonen borte». I det siste kapittelet planlegger et barn å reise alene for første gang. Mellom disse to scenene ligger en endring av fortellingstid. Bare en rød koffert dukker opp i begge scenene.",
         "Kofferten tilhører moren.",
-        "I den siste avsnittet åpnes stasjonen på nytt."
+        "I det siste avsnittet åpnes stasjonen på nytt."
       ],
       "topic": "kultur",
       "slug": "der-schluss-vor-dem-anfang",
@@ -5169,9 +5169,9 @@
         "Kurzfassung"
       ],
       "target": [
-        "En representant for ungdomsinitiativet fikk to minutter til sin uttalelse i bystyret. Formannen avbrøt henne tre ganger med spørsmål om saksbehandlingen. I protokollen fremstår hennes innlegg som en sammenhengende avsnitt. Det ordrette protokollen nevner avbrytelsene én for én, mens den utgitte kortversjonen kun oppgir resultatet.",
+        "En representant for ungdomsinitiativet fikk to minutter til sin uttalelse i bystyret. Formannen avbrøt henne tre ganger med spørsmål om saksbehandlingen. I protokollen fremstår hennes innlegg som et sammenhengende avsnitt. Den ordrette protokollen nevner avbrytelsene én for én, mens den utgitte kortversjonen kun oppgir resultatet.",
         "Taletiden ble ikke stoppet.",
-        "En lydopptak inneholder en ytterligere avbrytelse."
+        "Et lydopptak inneholder en ytterligere avbrytelse."
       ],
       "topic": "gesellschaft",
       "slug": "zwei-minuten-im-rat",
@@ -5589,7 +5589,7 @@
         "Vermessung"
       ],
       "target": [
-        "Et atlas registrerer en sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt.",
+        "Et atlas registrerer et sted kalt «Neuland» ved elvemunningen. På en samtidsskisse av en beboer heter samme sted «Alter Garten». Bildteksten i atlasen omtaler ubebodd mark. På skissen er enkelte bed og en brønn tegnet inn. Forlaget som utgir kartet nevner den offisielle innsamlingen som eneste grunnlag for kartet sitt.",
         "Skissen har ingen målestokk.",
         "Et brev nevner en sesongbasert bruk."
       ],
@@ -5939,7 +5939,7 @@
         "Begleitheft"
       ],
       "target": [
-        "En fortellingsring nedtegner historien om en forlatt verksted. Ved hver gjentakelse kommer et gjenstand til. I siste runde står et fullt orkester der. Kronikøren ønsker kun å arkivere den første versjonen. De involverte ser derimot endringene som selve gjenstanden i prosjektet. Arkivet kan ta opp en opptak og en kort ledsagende brosjyre.",
+        "En fortellingsring nedtegner historien om et forlatt verksted. Ved hver gjentakelse kommer et gjenstand til. I siste runde står et fullt orkester der. Kronikøren ønsker kun å arkivere den første versjonen. De involverte ser derimot endringene som selve gjenstanden i prosjektet. Arkivet kan ta opp en opptak og en kort ledsagende brosjyre.",
         "Det første opptaket varer åtte minutter.",
         "Et medlem har en liste over alle tilleggene."
       ],
@@ -6149,7 +6149,7 @@
         "Reihenfolge"
       ],
       "target": [
-        "Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder regelmessig så snart visningen zoomes ut. Rækkefølgen avhenger også av den siste søket.",
+        "Et digitalt kartprosjekt åpnes som standard over rådhuset. Den som flytter sin egen bosted til sentrum, får en annen utvalg av «nærliggende» tilbud. Prosjektbeskrivelsen omtaler listen som et overblikk over bylivet. I en test mangler små arrangementsteder regelmessig så snart visningen zoomes ut. Rækkefølgen avhenger også av det siste søket.",
         "Det vises maksimalt ti treff.",
         "En alternativ visning sorterer etter avstand."
       ],
@@ -6324,7 +6324,7 @@
         "Quelle"
       ],
       "target": [
-        "I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir et uoppdaget samtale mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde.",
+        "I det muntlige samtalene forsvaret en kandidat sin tese om at jeg-formen gjør en reiseskildring spesielt troverdig. Eksaminatoren peker på en passasje der fortelleren gjengir en samtale han ikke selv var vitne til mellom andre personer ordrett. I avslutningskapitlet nevner han tilgangen til andres dagbøker. For samtalen oppgir han ikke noen konkret kilde.",
         "Passasjen begynner uten kildehenvisning.",
         "Et forord betegner teksten som en litterær rekonstruksjon."
       ],
@@ -6561,7 +6561,7 @@
         "From the station, go across the square. Take the second street on the right. The cinema is next to the bank. Do not use the back door."
       ],
       "target": [
-        "Start ved bussholdeplassen. Gå forbi bakeriet. Snu til venstre ved det røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.",
+        "Start ved bussholdeplassen. Gå forbi bakeriet. Snu til venstre ved den røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.",
         "Fra stasjonen, gå over torget. Ta den andre gaten til høyre. Kinoen er ved siden av banken. Ikke bruk bakdøren."
       ],
       "title": "Hinter der Bäckerei abbiegen",
@@ -6691,7 +6691,7 @@
         "The river boat leaves at nine and eleven. A day pass costs twelve pounds and a single ride costs five. We want to take three rides. Our first stop is the market, which closes at ten."
       ],
       "target": [
-        "Jeg må besøke tante min på lørdag. En enkeltbillett koster ni pund. En tur- og returbillett koster fjorten. Den tregere toget er billigere etter ti, men tante min henter meg ved ni. Jeg vil reise hjem på kvelden. Finnes det en tur- og returbillett for det tidlige toget?",
+        "Jeg må besøke tante min på lørdag. En enkeltbillett koster ni pund. En tur- og returbillett koster fjorten. Det langsommere toget er billigere etter ti, men tante min henter meg ved ni. Jeg vil reise hjem på kvelden. Finnes det en tur- og returbillett for det tidlige toget?",
         "Flodbåten går ved ni og elleve. En dagspass koster tolv pund, og en enkeltreise koster fem. Vi vil ta tre turer. Den første stoppen er markedet, som stenger ved ti."
       ],
       "title": "Ein Ticket für Samstag",
@@ -6900,7 +6900,7 @@
       ],
       "target": [
         "Jeg er ved pakkekontoret. Søsteren min sendte en stor boks hit i forrige uke. Jeg har hentingnummeret, men jeg glemte vesken min hjemme. Kan du beholde boksen her til klokka fire, vennligst? Jeg kan komme tilbake med en vogn. Vil du ha telefonnummeret mitt?",
-        "Kofferten min er for stor til den lille skapet. Jeg har en togbillett og en kvittering. Kan du legge kofferten bak disken til klokka seks? Vil du se billetten min?"
+        "Kofferten min er for stor til det lille skapet. Jeg har en togbillett og en kvittering. Kan du legge kofferten bak disken til klokka seks? Vil du se billetten min?"
       ],
       "title": "Eine andere Art zu fragen",
       "question": "Was hat der Sprecher jetzt? Warum werden sie später wiederkommen?",
@@ -7029,7 +7029,7 @@
         "Two volunteers prepare the hall and one washes the cups. The person who washes up spends forty minutes alone after every event. One helper cannot lift tables and another has to leave at six."
       ],
       "target": [
-        "Hver lørdag driver tre naboer reparasjonsbordet vårt. I fjor måned la vi merke til at den samme personen alltid ble sent for å rydde. En frivillig foreslo å trekke navn fra en hatt. En annen pekte på at to personer trenger den siste bussen. Vi kom overeens om å dele dagen inn i oppgaver for åpning og stenging. De som går tidlig, setter nå opp bordene før den første besøket ankommer.",
+        "Hver lørdag driver tre naboer reparasjonsbordet vårt. I fjor måned la vi merke til at den samme personen alltid ble sent for å rydde. En frivillig foreslo å trekke navn fra en hatt. En annen pekte på at to personer trenger den siste bussen. Vi kom overeens om å dele dagen inn i oppgaver for åpning og stenging. De som går tidlig, setter nå opp bordene før det første besøket ankommer.",
         "To frivillige forbereder salen, og én vasker koppene. Personen som vasker, bruker førti minutter alene etter hvert arrangement. En hjelper kan ikke løfte bord, og en annen må gå klokka seks."
       ],
       "title": "Ein fairer Dienstplan",
@@ -7264,7 +7264,7 @@
       ],
       "target": [
         "På siste møte vårt var alle enige om at salen var for støyete. Vi brukte førti minutter på å diskutere klager og gikk uten en plan. I kveld har jeg tre minutter til å snakke. Jeg vil starte med eksemplet på to klubber som deler den samme veggen. Deretter vil jeg foreslå å flytte ett møte med en halv time. Til slutt vil jeg be begge klubbene prøve endringen i to uker.",
-        "Køen ved den felles kjøkkenet er lengst ved lunsjtid. To lag tar lunsjpause på samme tid. Ett lag kunne ta pausen sin femten minutter senere. Lederen er villig til å prøve en endring i én uke."
+        "Køen ved det felles kjøkkenet er lengst ved lunsjtid. To lag tar lunsjpause på samme tid. Ett lag kunne ta pausen sin femten minutter senere. Lederen er villig til å prøve en endring i én uke."
       ],
       "title": "Drei Minuten auf der Versammlung",
       "question": "Was ist letztes Mal schiefgelaufen? Was ist der vorgeschlagene Test?",
@@ -7653,7 +7653,7 @@
         "A theatre programme bears a handwritten note reading “first night”. A retired actor believes it refers to his own debut, several weeks into the run. The archive proposes to display it as a programme from the production’s opening performance. No date survives on the cover."
       ],
       "target": [
-        "På baksiden av et fotografi har noen blyantskrevet «Siste vakt, sannsynligvis april». Bildet viser ni arbeidere i tunge frakker utenfor en fabrikk. En tidligere ansatt, intervjuet tiår senere, identifiserer den tredje figuren som sin far og husker at han tok et annet jobb før fabrikken stengte. Det lokale arkivet foreslår teksten «Den siste vakten forlater fabrikken». Dets kurator peker på at blyantskriftene kan referere til én arbeiders siste dag. Verken fotografen eller personen som la til notatet er identifisert.",
+        "På baksiden av et fotografi har noen blyantskrevet «Siste vakt, sannsynligvis april». Bildet viser ni arbeidere i tunge frakker utenfor en fabrikk. En tidligere ansatt, intervjuet tiår senere, identifiserer den tredje figuren som sin far og husker at han tok en annen jobb før fabrikken stengte. Det lokale arkivet foreslår teksten «Den siste vakten forlater fabrikken». Dets kurator peker på at blyantskriftene kan referere til én arbeiders siste dag. Verken fotografen eller personen som la til notatet er identifisert.",
         "Et teaterprogram bærer en håndskrevet notat som lyder «første kveld». En pensjonert skuespiller mener det refererer til hans egen debut, flere uker inn i forestillingsserien. Arkivet foreslår å utstille det som et program fra produksjonens åpning. Ingen dato er bevart på omslaget."
       ],
       "title": "Ein Foto ohne Datum",
@@ -7809,7 +7809,7 @@
         "A board would renew a room hire agreement if weekend access continued. One member requested new curtains. The secretary promised to consult the owner. A bulletin says “Board renews agreement and orders curtains”. Volunteers are preparing a weekend timetable."
       ],
       "target": [
-        "Komiteen ville støtte en seks måneders forlengelse av kveldstrafikken hvis operatøren beholdt stoppestedet ved elvebredden. To medlemmer ba også om en gjennomgang av billettprisene, selv om de ikke gjorde støtten sitt betinget av dette. Formannen samtykket i å skrive til operatøren og rapportere tilbake før neste møte. En intern oppsummering reduserte diskusjonen til «Komiteen støtter kveldstrafikk og prisgjennomgang». Oppsummeringen sirkuleres til sjåførene som forbereder neste måneds ruter. Et foreslått endring av ruten ville gå forbi elvebredden for å spare ni minutter.",
+        "Komiteen ville støtte en seks måneders forlengelse av kveldstrafikken hvis operatøren beholdt stoppestedet ved elvebredden. To medlemmer ba også om en gjennomgang av billettprisene, selv om de ikke gjorde støtten sin betinget av dette. Formannen samtykket i å skrive til operatøren og rapportere tilbake før neste møte. En intern oppsummering reduserte diskusjonen til «Komiteen støtter kveldstrafikk og prisgjennomgang». Oppsummeringen sirkuleres til sjåførene som forbereder neste måneds ruter. En foreslått endring av ruten ville gå forbi elvebredden for å spare ni minutter.",
         "Et styre ville fornye en romleieavtale hvis helgetilgang fortsatte. Ett medlem ba om nye gardiner. Sekretæren lovet å konsultere eieren. Et nyhetsbrev sier «Styre fornyer avtale og bestiller gardiner». Frivillige forbereder en helgetidsplan."
       ],
       "title": "Was bei einer Kürzung verloren gehen darf",
@@ -7862,7 +7862,7 @@
       ],
       "target": [
         "En prøve av et nettbasert katalogsystem viste at erfarne brukere fant et ønsket tittel på en median tid på førti sekunder, sammenlignet med femti sekunder på det gamle nettstedet. Førstegangsbesøkere brukte lengre tid på det nye nettstedet, og fem av de tyve nykommere ga opp oppgaven. Utkastet til kunngjøringen sier: «Vår nye katalog sparer hver leser ti sekunder.» En designer peker på at prøven kun registrerte fullførte søk når tider ble beregnet. Biblioteket forbereder både en offentlig varsel og en intern beslutning om hvorvidt de skal beholde en bemannet hjelpedisk.",
-        "En prøve av en kiosk rapporterer en gjennomsnittlig tidsbesparelse på to minutter blant tilbakevendende kunder som fullførte et kjøp. Fire av seksten nye kunder trengte ansatte for å fullføre kjøpet. En skilt lover hver besøkende en raskere kasse. Lederne vurderer bemanningen."
+        "En prøve av en kiosk rapporterer en gjennomsnittlig tidsbesparelse på to minutter blant tilbakevendende kunder som fullførte et kjøp. Fire av seksten nye kunder trengte ansatte for å fullføre kjøpet. Et skilt lover hver besøkende en raskere kasse. Lederne vurderer bemanningen."
       ],
       "title": "Wenn die Vereinfachung das Ergebnis verändert",
       "question": "Warum ist die Behauptung über jeden einzelnen Leser unbegründet? Welcher Beleg ist am relevantesten, um die Beibehaltung der Hilfe zu rechtfertigen?",

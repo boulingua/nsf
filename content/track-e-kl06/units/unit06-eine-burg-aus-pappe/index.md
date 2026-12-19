@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Burg im schottischen Hochland“ auf dem Lernblatt an.
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Til byfestivalen bygger klassen vår en borg av gamle esker. Vi skjærer ut vinduene og maler en bro på gulvet. Den høyste tårnet er en meter høyt.
+Til byfestivalen bygger klassen vår en borg av gamle esker. Vi skjærer ut vinduene og maler en bro på gulvet. Det høyeste tårnet er en meter høyt.
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Til byfestivalen bygger klassen vår en borg av 〔 … 〕 esker. Vi skjærer ut vinduene og maler en bro på gulvet. Den høyste tårnet er en meter høyt.
+Til byfestivalen bygger klassen vår en borg av 〔 … 〕 esker. Vi skjærer ut vinduene og maler en bro på gulvet. Det høyeste tårnet er en meter høyt.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
