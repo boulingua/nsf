@@ -228,7 +228,7 @@
     "width": 1000
   },
   "static/downloads/a1/unit05_zwei-teller-fuer-das-mittagessen_exam-teacher.pdf": {
-    "pdf_sha256": "5c1da1df22d6b73b44d65bdebd4f405169b0e8e63b23f62ebc3b53baa47a15e7",
+    "pdf_sha256": "8d57e8108fa462ab896a6c93a3716659177749be030d4b6477db964e9df9fa47",
     "png_sha256": "578676cbb728b99d7a09ce67edd9c9ac91e251cae0622f9b14851035ef9a85af",
     "standard": "1000px",
     "width": 1000
@@ -384,7 +384,7 @@
     "width": 1000
   },
   "static/downloads/a1/unit09_der-ersatzschlaeger_exam-teacher.pdf": {
-    "pdf_sha256": "a0f9969107b78de789fe432077339feb85e19044e827973ee64ad016aebafe70",
+    "pdf_sha256": "a32228d4d6898b59a76d2f6b6064b7dbddd20b4b5b15255286e9490628727dda",
     "png_sha256": "2c8ad92b87d919f616c35708c262ba977caee492c48cdeca89126fb3b06ad17a",
     "standard": "1000px",
     "width": 1000
@@ -468,7 +468,7 @@
     "width": 1000
   },
   "static/downloads/a1/unit10_regen-am-markttag_exam-teacher.pdf": {
-    "pdf_sha256": "f1cdb1a418100f6f369633f7e645538de87a34e8f633838f53bfdaf25dd32e7c",
+    "pdf_sha256": "1b1e6a9fdce15b90ee214fe854c860c67e2d00d15714985757909710e732c173",
     "png_sha256": "bed8259e8ce6220f28e85fdd4255b0757174c5c1485fa2b3ae7475bc10cf3b2e",
     "standard": "1000px",
     "width": 1000
@@ -1428,14 +1428,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit03_die-irrefuehrende-einladung_exam-teacher.pdf": {
-    "pdf_sha256": "0e08c86af8f4f3e7ec3b64eeb0c12afa78d0456bb136d63e982461d1829ee70a",
-    "png_sha256": "7b53f52e5a9a1a536f6466236ce0ae049c123f7eb08ba28e02db831393eee62f",
+    "pdf_sha256": "1b15907dfd87e736c9f7826bf1f1405340810f47745b372b9d9c7dcb2d842a35",
+    "png_sha256": "544eb6b7fed9e52b73346a10f9358b292008ea45702262599f84640aea193fb0",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit03_die-irrefuehrende-einladung_exam.pdf": {
-    "pdf_sha256": "b85608dda0365f0c50c11b4386b831fc570719afb61063216e61ba095743ad2b",
-    "png_sha256": "0bf6b8f38ec47be9e870e2604db7addded71f193b09d119a27037aa677c97a07",
+    "pdf_sha256": "69f59b77c50649a82a94fae739194867f47d65090224da0ad1bc4166d388f161",
+    "png_sha256": "81fbef158b609cfeb90e7276162c7ebd09218f42729064d7ded75d83491aefce",
     "standard": "1000px",
     "width": 1000
   },
@@ -2544,14 +2544,14 @@
     "width": 1000
   },
   "static/downloads/c1/unit03_eine-stadt-gemessen-in-fenstern_exam-teacher.pdf": {
-    "pdf_sha256": "19fb307d806c0bbbde4c1003d4965e045e762d63e8f3610b5887235847b426cf",
-    "png_sha256": "a50e211442f526f81a1dba8ae0c1430291854ff5b4957dc2a4af275c9cafe34c",
+    "pdf_sha256": "e4c8841add10079b65cc7f584bb84f881bbd3750c8367a1fec3d3194348140e3",
+    "png_sha256": "b2cb4755f7979e23b4867460a4fae13202a6faaea5e08f30de9447df663e74f2",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/c1/unit03_eine-stadt-gemessen-in-fenstern_exam.pdf": {
-    "pdf_sha256": "83ac9c50533a79a96da9c3e43f3a53a280f5dd585df923ef371329fa7ddfa0a2",
-    "png_sha256": "3fbadd2a75102f51f0e04f1b798465127d9c5256f78c44eb9d6e3bb9e94d3c96",
+    "pdf_sha256": "e508626009dfe0c3348dc5b06826da1e6d15728aa9629a384c87f750ed038039",
+    "png_sha256": "b97b10a41d252232b8e1594a4e656b39acfead8a4c003c6a034419d089903d7b",
     "standard": "1000px",
     "width": 1000
   },
@@ -2880,7 +2880,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit01-das-gruene-abzeichen.pdf": {
-    "pdf_sha256": "0484bf7ae0368478b6a7b8ba85182e0e801b3e7ec869d9c423aa1bfc2f42dbe8",
+    "pdf_sha256": "6257b19072f690bee67d300f3ca50191c36d02af3b26b75b8a7878a125339dac",
     "png_sha256": "2138d283b6c6a5531e4c19b408a46a2d2cd1d0101c65386a415bb30881201099",
     "standard": "1000px",
     "width": 1000
@@ -3126,13 +3126,13 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-b2_unit06-eine-kamera-am-tor.pdf": {
-    "pdf_sha256": "736afd838ec7e3c3b6f601db893313ef51eb9e0ac7e51f9c029d2f56affc18fe",
+    "pdf_sha256": "2b00a4d9642e0e54d68ae5c66f4865e8768ab84f099ce99544c63c40ab71c870",
     "png_sha256": "b00d42f29f02aba61d0263c40a63114b3f35895811ca8279dbf3843c3bc682c9",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/kurs-b2_unit07-feedback-das-einen-entwurf-veraendert.pdf": {
-    "pdf_sha256": "8dd2b7e4d617288f4a60132993d6219c4848b712779cf146e3a045c32aca8225",
+    "pdf_sha256": "6e01c64a42dd69d7a2b799ae773572e7b90b1359c7144ab330667154c32d2086",
     "png_sha256": "bb6d26d99e83ff32750f83363d4905d62bebb50b9d61b59c20f9b77c50caeba4",
     "standard": "1000px",
     "width": 1000
@@ -3150,7 +3150,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-b2_unit10-zwei-rezensionen-ueber-einen-raum.pdf": {
-    "pdf_sha256": "81658516b215e84e231c39d7150edcef2785202e852c94ef89e8611ab9ae9ade",
+    "pdf_sha256": "0286fb501faa26cb5255fc48e27524562d5a57a5128e8b19c05149d6025894eb",
     "png_sha256": "f67c006f2f2c3e7fa06ded37e6247a66008b5bede7cecffd57626284552ff49f",
     "standard": "1000px",
     "width": 1000
@@ -4320,14 +4320,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit01-das-gruene-abzeichen-teacher.pdf": {
-    "pdf_sha256": "a2a958d82cd58f86256413e49b6e23e83c1d2907510fb7db4e4a28bb2bbc0af1",
-    "png_sha256": "ee7d20ee81d255a64e344ca436dc4469e7739a56318c1c5d98dd14234ae3358a",
+    "pdf_sha256": "59101e910a4d2ce34645419dbc5c5cb99136f4f4fd2ff04c4b5070e3ceba6332",
+    "png_sha256": "3ba4da94d86121e6039ca8a6f57e1f2ab2e0db8ae619689e14378f615c2e513b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit01-das-gruene-abzeichen.pdf": {
-    "pdf_sha256": "a5fc839e5acf5602d30a6e3b6b0330a6dfebcdedab4e29f90c1d0efc4bb5d58b",
-    "png_sha256": "ca9117df2c7761f9f9bb38cd03c3aafb9323d3a1ed62a508f5adaa671727e846",
+    "pdf_sha256": "c8eed74e4463ef2f2fcea6adeae34e6ed8a79e09c6d2423acfd34410b2c241c9",
+    "png_sha256": "6dea349d71282dc2afb8a731472ed04df6cd3b90c68cf53a9ebc2f4801fecbbe",
     "standard": "1000px",
     "width": 1000
   },
@@ -4812,26 +4812,26 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-b2_unit06-eine-kamera-am-tor-teacher.pdf": {
-    "pdf_sha256": "b4580d384926ac2b680943b41e51a375b41c87bbbde46ec27c5b723063bda72a",
-    "png_sha256": "3417dca6277e5595f23063b4947c1a5ed435132e908df60cca3a01078fd4c26e",
+    "pdf_sha256": "9cead3abc067819724f4490108ed320d424c1b1a86f7abf08dc0419131e67366",
+    "png_sha256": "bdbc86db8194a578478d6c4e15cd10becae13038912f212221a6fa8f33d1945a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b2_unit06-eine-kamera-am-tor.pdf": {
-    "pdf_sha256": "b12facf2eb8536965f3812ab99d6dc64ce6d2bfa21fdc86a43899ed7ce55f915",
-    "png_sha256": "f814a01a1a3f68a898cd1a3e00dc8efb6ffd42ecbccead32bb391eb1a59b63fa",
+    "pdf_sha256": "4ef99cf480cdfb5d8d1ce33e291fa2239d1818379a41e766a87d6f0bd65f6ee5",
+    "png_sha256": "b875d677a47448a6e1a4d643a79f9d2b73b823f3c8949f78c4adf32ac65f7f57",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b2_unit07-feedback-das-einen-entwurf-veraendert-teacher.pdf": {
-    "pdf_sha256": "8eacb2ede28eb127d8b876a184f9a94d9a754dd1e64c86e2d88da6fc608aa256",
-    "png_sha256": "1a5133545915be042c0ac6a08215474eea775c24e7acdd4ae1488072b4df9d13",
+    "pdf_sha256": "486bbedbb2a441d1b73912670b419c67044ea82011d1d9069c0f679786949f86",
+    "png_sha256": "f3bce463589b6a4b876ca9ecc101693af309d5e131da78574e558b257d96d250",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b2_unit07-feedback-das-einen-entwurf-veraendert.pdf": {
-    "pdf_sha256": "24f727836397c2a269ef71764415a8b6bd6fe7ffd5e622ab85b654152f12e16c",
-    "png_sha256": "0867d13744d5152e6a9450c49ebc515759ca10623ef3277ed57398ee3b33fefd",
+    "pdf_sha256": "8c6b2f5cd86aeb5cfccc789d9ec95a4533d095f02a2c8b932442621d13445220",
+    "png_sha256": "4e0a965610af5d87a85181e78f32d0c273fee6d1cd6ad3092fbd04ec0f970d24",
     "standard": "1000px",
     "width": 1000
   },
@@ -4860,14 +4860,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-b2_unit10-zwei-rezensionen-ueber-einen-raum-teacher.pdf": {
-    "pdf_sha256": "05b61ea945f3bcc478a022118ffb78da8767beb52311d78fd4453a63237cd31a",
-    "png_sha256": "153cbd1c3ab5294eebb43eb32e112605436c1b9eeb5eac1827ccd76cfb15f50c",
+    "pdf_sha256": "8c371e7a9fe2808c58f89968dd77b203c6ee3c1bf2d8c7bfcff4d9d3e23ee1d0",
+    "png_sha256": "b42ea7a425efca7528202a5df228bf3e63d58b3dd6ed2bf677a5ba68f581165c",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b2_unit10-zwei-rezensionen-ueber-einen-raum.pdf": {
-    "pdf_sha256": "0247210c75f6a18a31fdc02aca652ea13c7bc747d1c9fdf514c5dcd2930578ba",
-    "png_sha256": "88448113e0033de88334cbac3890d0c9bf82ab87724d39e589d174df9b7f1b5f",
+    "pdf_sha256": "bdf6c35de7f3c4e9033a6d1dae68ff37155cfe1eda8f465625b1dccafb848d96",
+    "png_sha256": "ae0fdbc47e50247a03cc09055aa09535a6d65601d6fb721d653b1e54f8c3bcd0",
     "standard": "1000px",
     "width": 1000
   },

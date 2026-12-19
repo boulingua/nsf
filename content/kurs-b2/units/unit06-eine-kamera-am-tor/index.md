@@ -98,7 +98,7 @@ Formuliere die erste Aussage für jemanden, der den Text nicht lesen kann. Welch
 
 ### Aufgabe 2 · Genau lesen
 
-Welche operative Frage bleibt unbeantwortet? Welche Alternative mit geringerer Auswirkung wird vorgeschlagen?
+Welche Frage zum Einsatz der Kamera bleibt offen? Welche weniger einschneidende Alternative wird vorgeschlagen?
 
 Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kannst du die Rolle selbst übernehmen. Unterstreiche in deiner Antwort den Teil, den du am Text zeigen kannst. Kennzeichne selbst ergänzte Beispiele mit einem Stern. Vergleiche deine Lösung erst am Schluss mit der Musterantwort.
 
@@ -132,7 +132,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 {{< details title="Lösungen und Belege" role="key" >}}
 
 1. Orientiere dich an der ersten Sinneinheit. Vergleiche Personen, Handlung und Zeit mit dem Anfang der Vorlage.
-2. Wer hätte Zugriff auf die Aufnahmen. Verbessere die Beleuchtung und werte die Berichte nach sechs Wochen aus.
+2. Es ist unklar, wer die Aufnahmen sehen darf. Als Alternative könnte man die Beleuchtung verbessern und nach sechs Wochen die Schadensmeldungen prüfen.
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
@@ -174,7 +174,7 @@ Nimm deine Frage vom Anfang wieder zur Hand. Beantworte sie mit einer konkreten 
 
 ## Hinweise für Lehrkräfte {#teacher-notes}
 
-Prüfen Sie vor dem Einsatz die Lesefassung gegen die Ausgangsquelle. Beobachten Sie bei „Eine Kamera am Tor“, ob die Gruppe zwischen belegten und ergänzten Angaben unterscheidet. Besprechen Sie Aufgabe 2 anhand der Antwort „Wer hätte Zugriff auf die Aufnahmen. Verbessere die Beleuchtung und werte die Berichte nach sechs Wochen aus.“ und lassen Sie andere begründete Lösungen zu. Halten Sie benötigte Hilfen und tatsächliche Bearbeitungszeit getrennt fest.
+Prüfen Sie vor dem Einsatz die Lesefassung gegen die Ausgangsquelle. Beobachten Sie bei „Eine Kamera am Tor“, ob die Gruppe zwischen belegten und ergänzten Angaben unterscheidet. Besprechen Sie Aufgabe 2 anhand der Antwort „Es ist unklar, wer die Aufnahmen sehen darf. Als Alternative könnte man die Beleuchtung verbessern und nach sechs Wochen die Schadensmeldungen prüfen.“ und lassen Sie andere begründete Lösungen zu. Halten Sie benötigte Hilfen und tatsächliche Bearbeitungszeit getrennt fest.
 
 ## Quellen
 
