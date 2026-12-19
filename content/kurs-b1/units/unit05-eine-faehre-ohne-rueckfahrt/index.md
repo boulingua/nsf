@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Eine Fähre im Südpazifik“ auf dem Lernblatt an. Fa
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Den direkte ferga når øya på tjue minutter, men den tar ikke med sykkler på travle dager. Den lengre ruten tar femti minutter og har alltid plass til sykkler. Gruppa vår må nå øya før verkstedet starter klokka ti. Den første båten på hver rute går klokka ni. Vi kunne la syklene bli hjemme, selv om salen er en lang tur fra havnen.
+Den direkte ferga når øya på tjue minutter, men den tar ikke med sykler på travle dager. Den lengre ruten tar femti minutter og har alltid plass til sykler. Gruppa vår må nå øya før verkstedet starter klokka ti. Den første båten på hver rute går klokka ni. Vi kunne la syklene bli hjemme, selv om salen er en lang tur fra havnen.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Den direkte ferga når øya på tjue minutter, men den tar ikke med sykkler på travle dager. Den lengre ruten tar femti minutter og har alltid plass til sykkler. Gruppa vår må nå øya før verkstedet starter klokka ti. Den første båten på hver rute går klokka ni. Vi kunne la syklene bli hjemme, selv om salen er en lang tur fra 〔 … 〕.
+Den direkte ferga når øya på tjue minutter, men den tar ikke med sykler på travle dager. Den lengre ruten tar femti minutter og har alltid plass til sykler. Gruppa vår må nå øya før verkstedet starter klokka ti. Den første båten på hver rute går klokka ni. Vi kunne la syklene bli hjemme, selv om salen er en lang tur fra 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

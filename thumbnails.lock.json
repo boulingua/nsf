@@ -1548,14 +1548,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit05_eine-faehre-ohne-rueckfahrt_exam-teacher.pdf": {
-    "pdf_sha256": "6ec20cd7cc8dbaccd59cf33343866bfbf02eb52900828e2cc1d0edda3d2e461a",
-    "png_sha256": "b6432ee64d29b03f032777e52917c3f8ea4a758fd4850c65981ed91256188253",
+    "pdf_sha256": "b32f15bdec7ffc2e37f740aa988c12883d004cc429fc98b2b56b3be9fd215e65",
+    "png_sha256": "478fe903d6d66d4f059324d43db834129414d63f2dcb1a8b164881ea96a56cb4",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit05_eine-faehre-ohne-rueckfahrt_exam.pdf": {
-    "pdf_sha256": "16bd4f89040e1389a055cfa52a724678426aa543516d445bd57c83e6adfd7cd2",
-    "png_sha256": "855ba73f8ec77b3ef90711d70e7a1fca2ec8a50fd4f63916bdd14a955eeca1c3",
+    "pdf_sha256": "65719bb0448c78c4d9af3f9cccd9b32d8dce4040e28cdaa89b6de53338002ac8",
+    "png_sha256": "0c34a0c2b751f25f046bb982a8c2183bf1972fbd46b8e89309dcd45e0e2babed",
     "standard": "1000px",
     "width": 1000
   },
@@ -2988,7 +2988,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a2_unit07-ein-anruf-in-zwei-zeitzonen.pdf": {
-    "pdf_sha256": "59080767090597371f111bc183083b8a59cc3a7d981e16b9135811f9c48fc6d0",
+    "pdf_sha256": "d93f9c634cd6dd42ba71e4236d6b573566ceef67553edba73e7a5ae1ba1b4b37",
     "png_sha256": "191b046bafaf991b137eb2dbfbbde8356c55c3cde1c539d9b759325b854f9d9b",
     "standard": "1000px",
     "width": 1000
@@ -3048,7 +3048,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-b1_unit05-eine-faehre-ohne-rueckfahrt.pdf": {
-    "pdf_sha256": "dcd8aa0651a90158c10ebcc7147bad34cb08c96067a86704721fa737c52d85a6",
+    "pdf_sha256": "24bf91bc4f7038b11679f61cd9eadbf86cd0697e107802451bbc8a80ad2cfb93",
     "png_sha256": "4ce0bcf6ce01ca7abef4f364fee9fc77f00ca619597b0fcae407fae2a26f9184",
     "standard": "1000px",
     "width": 1000
@@ -4536,14 +4536,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a2_unit07-ein-anruf-in-zwei-zeitzonen-teacher.pdf": {
-    "pdf_sha256": "5eccb82046f1f27cc3e81ff6e61ba9cda24c445415d1e10ed62691ad708aba0f",
-    "png_sha256": "3b079742b9e7fd453734da1bd57da5b1f6e78b1eea332463eae573ab174a1a3a",
+    "pdf_sha256": "1edab3a116402dbf2cb0807305ef9aa74228512d2004ea06509b369d63b589ba",
+    "png_sha256": "8e357d1c9434c20a6ff7789ab41596677091d6ef78fd43ae8ad0d001838d7081",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a2_unit07-ein-anruf-in-zwei-zeitzonen.pdf": {
-    "pdf_sha256": "8a44a79abb0b6014d657fa0eeb5fbd6ed465d5331eaea82c4a1647d41c3f7469",
-    "png_sha256": "ee04f994dda523436d3ac021a4905d3c34c1945a1d6377ed394822487c24b448",
+    "pdf_sha256": "37751c141645d5d3233dee412ca5bd1c9a62b1b3b5d231297c428f9bfc9172b6",
+    "png_sha256": "1ae021654d6f7ed50c76b529e85137d427737d7ca9719548060914c440fe967b",
     "standard": "1000px",
     "width": 1000
   },
@@ -4656,14 +4656,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-b1_unit05-eine-faehre-ohne-rueckfahrt-teacher.pdf": {
-    "pdf_sha256": "643d4c80867a915d80dde8023fbf52591f816ae429d6a26951fde8ec3a3fbdb9",
-    "png_sha256": "3f5892e47c3d96f47c1668e7e41ef1dece5c318aaf21e4f516f4746b3ca5bc37",
+    "pdf_sha256": "5b5acef0a99156013a7a7a8db97d4f337dbc737ef456c25f982adaf86caa350a",
+    "png_sha256": "dc458cee913d74c0895d18e1cdb0b33c140bda446ef55f45c0b6e135321d4a0a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b1_unit05-eine-faehre-ohne-rueckfahrt.pdf": {
-    "pdf_sha256": "8470cdee7949893f3b0480637292d66156b721d9523dd5b19d2403f65e3f739a",
-    "png_sha256": "947d070e10c5ea81a86c84188ffd9bacc129b316c2a26af9082b2a7242f6f027",
+    "pdf_sha256": "f391dadca44319aaf0034e637a39bd3bfbf1fd7a73fa6f123a9ed390ca5c322a",
+    "png_sha256": "89b5acc4504bfaeb9580112372fb93d2503be24454574888f750f4b58de55f66",
     "standard": "1000px",
     "width": 1000
   },

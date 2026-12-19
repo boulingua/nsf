@@ -6847,7 +6847,7 @@
         "We have already booked the studio. Kim has written the questions. We have not sent a map to the guest yet. The guest is leaving home in twenty minutes. Could you send it now?"
       ],
       "target": [
-        "Jeg har akkurat ferdig med presentasjonene for vår videosamtale. Lee har allerede sjekket datoene, men vi har ikke testet lyden ennå. Det er syv her og ni hjemme hos Lee. Kan vi ringe nå? Lee slår vanligvis av datamaskinen halv ti.",
+        "Jeg har nettopp gjort ferdig lysbildene til videosamtalen vår. Lee har allerede sjekket datoene, men vi har ikke testet lyden ennå. Det er syv her og ni hjemme hos Lee. Kan vi ringe nå? Lee slår vanligvis av datamaskinen halv ti.",
         "Vi har allerede bestilt studioet. Kim har skrevet spørsmålene. Vi har ikke sendt et kart til gjesten ennå. Gjesten forlater hjemmet om tyve minutter. Kan du sende det nå?"
       ],
       "title": "Ein Anruf in zwei Zeitzonen",
@@ -7107,8 +7107,8 @@
         "The express bus arrives at the theatre at seven but requires a reservation. The local bus arrives at seven fifteen and takes cash. The doors close at seven twenty. Our group has cash but no booking yet."
       ],
       "target": [
-        "Den direkte ferga når øya på tjue minutter, men den tar ikke med sykkler på travle dager. Den lengre ruten tar femti minutter og har alltid plass til sykkler. Gruppa vår må nå øya før verkstedet starter klokka ti. Den første båten på hver rute går klokka ni. Vi kunne la syklene bli hjemme, selv om salen er en lang tur fra havnen.",
-        "Ekspresbussen ankommer teateret klokka syv, men krever en reservasjon. Den lokale bussen ankommer klokka syv femten og tar kun kontanter. Dørene stenger klokka syv tjue. Gruppa vår har kontanter, men ingen reservasjon ennå."
+        "Den direkte ferga når øya på tjue minutter, men den tar ikke med sykler på travle dager. Den lengre ruten tar femti minutter og har alltid plass til sykler. Gruppa vår må nå øya før verkstedet starter klokka ti. Den første båten på hver rute går klokka ni. Vi kunne la syklene bli hjemme, selv om salen er en lang tur fra havnen.",
+        "Ekspressbussen kommer til teateret klokka sju, men du må bestille plass. Lokalbussen kommer kvart over sju, og du kan betale kontant. Dørene stenger tjue over sju. Gruppa vår har kontanter, men ingen reservasjon ennå."
       ],
       "title": "Eine Fähre ohne Rückfahrt",
       "question": "Was macht die direkte Route unsicher? Wie viel Zeit bleibt nach der langsameren Überfahrt?",

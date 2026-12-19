@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Freundschaft per Video“ auf dem Lernblatt an. Falls 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Jeg har akkurat ferdig med presentasjonene for vår videosamtale. Lee har allerede sjekket datoene, men vi har ikke testet lyden ennå. Det er syv her og ni hjemme hos Lee. Kan vi ringe nå? Lee slår vanligvis av datamaskinen halv ti.
+Jeg har nettopp gjort ferdig lysbildene til videosamtalen vår. Lee har allerede sjekket datoene, men vi har ikke testet lyden ennå. Det er syv her og ni hjemme hos Lee. Kan vi ringe nå? Lee slår vanligvis av datamaskinen halv ti.
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Jeg har akkurat ferdig med presentasjonene for vår videosamtale. Lee har allerede sjekket 〔 … 〕, men vi har ikke testet lyden ennå. Det er syv her og ni hjemme hos Lee. Kan vi ringe nå? Lee slår vanligvis av datamaskinen halv ti.
+Jeg har nettopp gjort ferdig lysbildene til videosamtalen vår. Lee har allerede sjekket 〔 … 〕, men vi har ikke testet lyden ennå. Det er syv her og ni hjemme hos Lee. Kan vi ringe nå? Lee slår vanligvis av datamaskinen halv ti.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
