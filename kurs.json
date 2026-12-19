@@ -6380,7 +6380,7 @@
       ],
       "target": [
         "Hei, jeg er Kit. Jeg er ny her. Merket mitt er grønt. Dette er Sami. Han er i kunstklubben. Merket hans er gult. Vi sitter ved bord seks. Kom og sett deg sammen med oss!",
-        "Hei! Jeg er Ola. Dette er Ben. Vi er i bokklubben. Kortet mitt er rødt. Ben har et blått kort. Stolene våre er nær døren, i rad fem."
+        "Hei! Jeg er Ola. Dette er Ben. Vi er i bokklubben. Kortet mitt er rødt. Ben har et blått kort. Plassene våre er nær døren, på femte rad."
       ],
       "title": "Das grüne Abzeichen",
       "question": "Wer ist im Kunstclub? Wo kannst du dich mit Kit hinsetzen?",
@@ -6432,7 +6432,7 @@
       ],
       "target": [
         "Velkommen, Jo! Det er en seng ved vinduet. Det er to lamper på skrivebordet. Nøkkelen din er i den grønne koppen. Bøkene mine er på stolen. Legg vesken din under sengen.",
-        "Hei, Mel. Det er tre kopper på hyllen. Teet ditt er i den blå esken på bordet. Den lille døren ved kjøleskapet går til hagen."
+        "Hei, Mel. Det er tre kopper på hyllen. Teen din er i den blå esken på bordet. Den lille døren ved kjøleskapet går til hagen."
       ],
       "title": "Ein Zimmer für Jo",
       "question": "Wie viele Lampen gibt es? Wo kann Jo den Schlüssel finden?",
@@ -6457,7 +6457,7 @@
         "I work at a café on Friday. I start at eight. I make coffee at ten. My friend comes at twelve. On Saturday the café opens at nine."
       ],
       "target": [
-        "Alarmen min ringer klokka seks. Jeg står opp klokka seks ti. Klokka seks halv sju lager jeg te. Bussen min går klokka syv. På søndag sover jeg til ni. Det er ingen buss på søndag.",
+        "Alarmen min ringer klokka seks. Jeg står opp klokka ti over seks. Klokka halv sju lager jeg te. Bussen min går klokka sju. På søndag sover jeg til ni. Det er ingen buss på søndag.",
         "Jeg jobber på en kafé på fredag. Jeg starter klokka åtte. Jeg lager kaffe klokka ti. Vennen min kommer klokka tolv. På lørdag åpner kaféen klokka ni."
       ],
       "title": "Bevor der erste Bus kommt",
@@ -6483,8 +6483,8 @@
         "At our food cart, you can get soup or a roll. The soup comes with bread. Tea is free with a roll. We have no lemonade today."
       ],
       "target": [
-        "Ved disken ber jeg om en ostesandwich og en eple. Min venn Flo vil ha en egg og litt juice. Vi har to fat. Sandwichene er varme i dag. Kan jeg få litt vann også, takk?",
-        "Ved matvognen kan du få suppe eller en bolle. Suppen kommer med brød. Te er gratis med en bolle. Vi har ingen sitronsaft i dag."
+        "Ved disken ber jeg om en ostesandwich og et eple. Vennen min Flo vil ha et egg og litt juice. Vi har to brett. Sandwichene er varme i dag. Kan jeg få litt vann også, takk?",
+        "I matvognen vår kan du kjøpe suppe eller et rundstykke. Du får brød til suppen. Kjøper du et rundstykke, får du gratis te. Vi har ikke limonade i dag."
       ],
       "title": "Zwei Teller für das Mittagessen",
       "question": "Wer möchte Saft? Welche Art von Sandwich bestelle ich?",
@@ -6509,8 +6509,8 @@
         "I have five pounds. A loaf of bread costs two pounds and a jar of jam costs three. A bottle of milk costs one pound."
       ],
       "target": [
-        "Jeg har tre pund. En pose ris koster to pund. En rød paprika koster femti pence. To paprikaer koster ett pund. Jeg kan kjøpe riset og to paprikaer. Hvor mye koster en sitron?",
-        "Jeg har fem pund. En brødskive koster to pund og en krukke med marmelade koster tre. En flaske med melk koster ett pund."
+        "Jeg har tre pund. En pose ris koster to pund. En rød paprika koster femti pence. To paprikaer koster ett pund. Jeg kan kjøpe risen og to paprikaer. Hvor mye koster en sitron?",
+        "Jeg har fem pund. Et brød koster to pund, og et glass syltetøy koster tre. En flaske med melk koster ett pund."
       ],
       "title": "Die letzten drei Pfund",
       "question": "Was kostet eine Paprika? Wie viel Geld bleibt nach dem Reis und den zwei Paprika übrig?",
@@ -6535,8 +6535,8 @@
         "There is a small blue bag at the front desk. It has a star on the side. The two red bags by the door belong to our swimming team."
       ],
       "target": [
-        "Er dette jakken din? Den er lang og grå. Den har fire sorte knapper. Nei, jakken min er kort. Den har to store lommer. Disse hanskene er mine. Kan jeg ta dem?",
-        "Det er en liten blå veske ved resepsjonen. Den har en stjerne på siden. De to røde veskene ved døren tilhører svømmeholdet vårt."
+        "Er dette kåpen din? Den er lang og grå. Den har fire sorte knapper. Nei, kåpen min er kort. Den har to store lommer. Disse hanskene er mine. Kan jeg ta dem?",
+        "Det er en liten blå veske ved resepsjonen. Den har en stjerne på siden. De to røde veskene ved døren tilhører svømmelaget vårt."
       ],
       "title": "Wem gehört dieser Mantel?",
       "question": "Wie viele Knöpfe hat der graue Mantel? Welche Sachen will die zweite Person mitnehmen?",
@@ -6561,8 +6561,8 @@
         "From the station, go across the square. Take the second street on the right. The cinema is next to the bank. Do not use the back door."
       ],
       "target": [
-        "Start ved bussholdeplassen. Gå forbi bakeriet. Snu til venstre ved den røde porten. Gå over broen. Bassengets er til høyre. Ikke gå inn i parken. Den stenger klokken fem.",
-        "Fra stasjonen, gå over torget. Ta den andre gaten til høyre. Kinoen er ved siden av banken. Ikke bruk bakdøren."
+        "Start ved bussholdeplassen. Gå forbi bakeriet. Ta til venstre ved den røde porten. Gå over broen. Svømmebassenget ligger på høyre side. Ikke gå inn i parken. Den stenger klokken fem.",
+        "Gå fra stasjonen og tvers over torget. Ta den andre gaten til høyre. Kinoen er ved siden av banken. Ikke bruk bakdøren."
       ],
       "title": "Hinter der Bäckerei abbiegen",
       "question": "Wo biege ich links ab? Auf welcher Seite ist der Pool?",
@@ -6588,7 +6588,7 @@
       ],
       "target": [
         "Jeg kan spille tennis, men jeg kan ikke serve godt. Kan du vise meg? Jeg har en ekstra racket. Vi kan møtes på bane tre klokka fire. Vennligst ta med to baller. Klubben har et nett.",
-        "Dansklubben vår møtes på tirsdag. Jeg kan danse den første dansen. Den andre er rask. Kan du lære meg det siste steget? Ta med flate sko."
+        "Danseklubben vår møtes på tirsdag. Jeg kan danse den første dansen. Den andre er rask. Kan du lære meg det siste steget? Ta med flate sko."
       ],
       "title": "Der Ersatzschläger",
       "question": "Wobei brauche ich Hilfe? Was sollst du mitbringen?",
@@ -6614,7 +6614,7 @@
       ],
       "target": [
         "Det er kaldt ute. Det regner nå. Mina har på seg en varm lue og støvler. Den nye paraplyen hennes er hjemme. Jeg har en stor jakke, men skoene mine er våte. Vi går hjem.",
-        "Solen skinner. Laget vårt venter ved innsjøen. Det er vind. To barn flyger en drake. Vi har kalde drikker til alle."
+        "Solen skinner. Laget vårt venter ved innsjøen. Det blåser. To barn flyr med en drage. Vi har kalde drikker til alle."
       ],
       "title": "Regen am Markttag",
       "question": "Wo ist Minas Schirm? Wessen Schuhe sind nass?",
@@ -6639,8 +6639,8 @@
         "We have a picnic in the park on Sunday at two. There are six of us. Do you like strawberries? Please bring a spoon for the ice cream."
       ],
       "target": [
-        "Det er Paz' fødselsdag på fredag. Vi har en liten fest hjemme klokka fem. Ti personer kommer. Det er en sitronkake. liker du sitron? Vi har også bananer. Vennligst ta med en kopp.",
-        "Vi har en piknik i parken på søndag klokka to. Vi er seks. Liker du jordbær? Vennligst ta med en skje til isen."
+        "Paz har bursdag på fredag. Vi har en liten fest hjemme klokka fem. Ti personer kommer. Vi har sitronkake. Liker du sitron? Vi har også bananer. Vennligst ta med en kopp.",
+        "Vi skal på piknik i parken søndag klokka to. Vi er seks stykker. Liker du jordbær? Vennligst ta med en skje til isen."
       ],
       "title": "Ein Kuchen für zehn",
       "question": "Um wie viel Uhr beginnt die Party? Was müssen die Gäste mitbringen?",
@@ -6665,8 +6665,8 @@
         "The bus to the beach leaves at nine. The old stop is closed. Wait outside the library at a quarter to nine. I have a blue beach bag."
       ],
       "target": [
-        "Tog vårt går klokka tolv. Møt meg ved ur klokka elleve og et halvt. Vent! Uret er borte. Møt meg ved billettluken på perrong to. Jeg har billettene våre og et kart.",
-        "Bussen til stranden går klokka ni. Den gamle holdeplassen er stengt. Vent utenfor biblioteket klokka ni minus kvarter. Jeg har en blå strandpose."
+        "Toget vårt går klokka tolv. Møt meg ved stasjonsklokka halv tolv. Vent! Klokka er borte. Møt meg ved billettluken på plattform to. Jeg har billettene våre og et kart.",
+        "Bussen til stranden går klokka ni. Den gamle holdeplassen er stengt. Vent utenfor biblioteket klokka kvart på ni. Jeg har en blå strandveske."
       ],
       "title": "Treffpunkt Gleis zwei",
       "question": "Wo treffen wir uns jetzt? Wann fährt der Zug ab?",

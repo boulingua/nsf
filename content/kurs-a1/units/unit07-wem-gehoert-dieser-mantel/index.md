@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Pullover am Bügel“ auf dem Lernblatt an. Falls du o
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Er dette jakken din? Den er lang og grå. Den har fire sorte knapper. Nei, jakken min er kort. Den har to store lommer. Disse hanskene er mine. Kan jeg ta dem?
+Er dette kåpen din? Den er lang og grå. Den har fire sorte knapper. Nei, kåpen min er kort. Den har to store lommer. Disse hanskene er mine. Kan jeg ta dem?
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Er dette jakken din? Den er lang og grå. Den har fire sorte knapper. Nei, jakken min er kort. Den har to 〔 … 〕 lommer. Disse hanskene er mine. Kan jeg ta dem?
+Er dette kåpen din? Den er lang og grå. Den har fire sorte knapper. Nei, kåpen min er kort. Den har to 〔 … 〕 lommer. Disse hanskene er mine. Kan jeg ta dem?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

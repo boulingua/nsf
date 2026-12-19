@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Preise im Supermarkt“ auf dem Lernblatt an. Falls du
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Jeg har tre pund. En pose ris koster to pund. En rød paprika koster femti pence. To paprikaer koster ett pund. Jeg kan kjøpe riset og to paprikaer. Hvor mye koster en sitron?
+Jeg har tre pund. En pose ris koster to pund. En rød paprika koster femti pence. To paprikaer koster ett pund. Jeg kan kjøpe risen og to paprikaer. Hvor mye koster en sitron?
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Jeg har tre pund. En pose ris koster to pund. En rød paprika koster femti pence. To paprikaer koster ett pund. Jeg kan kjøpe riset og to paprikaer. Hvor mye koster en 〔 … 〕?
+Jeg har tre pund. En pose ris koster to pund. En rød paprika koster femti pence. To paprikaer koster ett pund. Jeg kan kjøpe risen og to paprikaer. Hvor mye koster en 〔 … 〕?
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
